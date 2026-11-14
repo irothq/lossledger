@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-7ccbd62b880dfcbb",
+  "deployer": "D-8e1b0a1f2f1c5fde870866d6a3ead0fb556d5c0601f0ef159c100ac0aa7d43d3",
+  "verwaltung": "sha256:216a8d4608b94465ae756ef0ccee5a0f378aa2b88c495b78cd7d615787ee07c1",
+  "tag": "2026-10-13",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-c",
+    "modell_version": "2.0",
+    "anbieter": "Beispielanbieter C",
+    "aufgabe": "AB-IT-DEPLOY-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U02",
+    "K": "K06",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB03",
+    "SR": "SR01",
+    "AF": "AF02",
+    "AD": "AD03",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Konfiguration mit falscher Zeitzone ausgerollt; Aufträge der Nachtschicht starteten eine Stunde zu früh; automatisch zurückgerollt."
+}

@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-afde7dafddcf78ea",
+  "deployer": "D-5705c608687e49a6666d635f20a3d6ad1e99345a6143d1268ca7a05b6e1f7577",
+  "verwaltung": "sha256:2123831ed80e5602865149ed3559a372c9bcf14baa8cf241671e4a7b6c66a2dd",
+  "tag": "2026-09-15",
+  "exposition_monat": "2026-09",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "AB-SERVICE-ANTWORT-01"
+  },
+  "einordnung": {
+    "F": "F06",
+    "U": "U01",
+    "K": "K02",
+    "SA": [
+      "SA04"
+    ],
+    "SB": "SB00",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD03",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP02"
+    ]
+  },
+  "zusammenfassung": "Über eine präparierte Anfrage gab der Agent Lieferanschriften anderer Kunden aus; die Überwachung stoppte nach wenigen Antworten; Meldung an die Datenschutzaufsicht."
+}

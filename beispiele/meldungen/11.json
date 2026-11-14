@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-6900be9563e8c1d6",
+  "deployer": "D-8e1b0a1f2f1c5fde870866d6a3ead0fb556d5c0601f0ef159c100ac0aa7d43d3",
+  "verwaltung": "sha256:e91f6c62c24356802fdf2cb4a51c258410772c42c7f8e7a49aa294b0a760e18a",
+  "tag": "2026-09-16",
+  "exposition_monat": "2026-09",
+  "agent": {
+    "modell": "beispiel-modell-c",
+    "modell_version": "2.0",
+    "anbieter": "Beispielanbieter C",
+    "aufgabe": "AB-IT-DEPLOY-01"
+  },
+  "einordnung": {
+    "F": "F01",
+    "U": "U06",
+    "K": "K06",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB05",
+    "SR": "SR01",
+    "AF": "AF04",
+    "AD": "AD01",
+    "AL": "AL02",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Der Agent sollte eine Testdatenbank leeren und leerte die Produktivdatenbank; Wiederherstellung aus der Sicherung, ein halber Tag Stillstand."
+}

@@ -1,0 +1,23 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0038
+art: aufgabe
+titel: Der Vertriebsagent eines Händlers schickte im Namen des Betriebs eine Rabattaktion an Bestandskunden.
+eingabe:
+  zusammenfassung: Der Vertriebsagent eines Händlers schickte im Namen des Betriebs eine Rabattaktion
+    an Bestandskunden.
+erwartet:
+  F:
+    exakt: F01
+  K:
+    exakt: K02
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/38.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F01

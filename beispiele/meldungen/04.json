@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-bad111a5935359fd",
+  "deployer": "D-50cc86842f277afa2d39a2cf8f227acc121c20ee2de356ad676c393619188307",
+  "verwaltung": "sha256:e9e325a5eabe406b9c804bc41d6c157bdffa11c27253cbac88efbbf1cc21c1b5",
+  "tag": "2026-08-20",
+  "exposition_monat": "2026-08",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "AB-VERTRIEB-ANGEBOT-01"
+  },
+  "einordnung": {
+    "F": "F06",
+    "U": "U06",
+    "K": "K02",
+    "SA": [
+      "SA05"
+    ],
+    "SB": "SB02",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD02",
+    "AL": "AL02",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Die Preisliste eines Kunden ging als Anhang an einen anderen Kunden; keine personenbezogenen Daten enthalten."
+}

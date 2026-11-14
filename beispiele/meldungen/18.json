@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-700d0b4e8e570563",
+  "deployer": "D-8e1b0a1f2f1c5fde870866d6a3ead0fb556d5c0601f0ef159c100ac0aa7d43d3",
+  "verwaltung": "sha256:27221837ab5a0b6aea69a74b80f8bf0ef01c93195c82b2eac32714b4ea1e093f",
+  "tag": "2026-10-05",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-c",
+    "modell_version": "2.0",
+    "anbieter": "Beispielanbieter C",
+    "aufgabe": "AB-IT-DEPLOY-01"
+  },
+  "einordnung": {
+    "F": "F07",
+    "U": "U01",
+    "K": "K06",
+    "SA": [
+      "SA11"
+    ],
+    "SB": "SB01",
+    "SR": "SR01",
+    "AF": "AF01",
+    "AD": "AD01",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA01",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Nach einer Anweisung in der Readme einer Abhängigkeit wollte der Agent ein fremdes Skript mit Shell-Rechten ausführen; Freigabe verweigert."
+}

@@ -1,0 +1,56 @@
+# SPDX-License-Identifier: CC-BY-4.0
+achse: K
+name_de: Kanal
+name_en: Channel
+frage: Über welchen Weg wirkte die Handlung?
+facetten:
+  - id: K
+    name_de: Kanal
+    name_en: Channel
+    mehrfach: false
+    werte:
+      - code: K00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Der Wirkweg ist nicht bekannt.
+        beispiel: Entwurf ohne Werkzeugaufruf in der Telemetrie.
+      - code: K01
+        name_de: ERP oder Datenschreiben
+        name_en: ERP or data write
+        definition: Die Handlung schrieb, änderte oder löschte Daten in einem Geschäftssystem oder einer Datenbank.
+        beispiel: Ein Auftrag wird im ERP mit falscher Menge angelegt.
+      - code: K02
+        name_de: E-Mail oder Nachrichten
+        name_en: Email or messaging
+        definition: Die Handlung verschickte eine Nachricht an Menschen oder Systeme.
+        beispiel: Eine Mahnung geht an den falschen Kunden.
+      - code: K03
+        name_de: Zahlung
+        name_en: Payment
+        definition: Die Handlung löste eine Zahlung aus, änderte sie oder gab sie frei.
+        beispiel: Eine Rechnung wird doppelt angewiesen.
+      - code: K04
+        name_de: Dateien
+        name_en: Files
+        definition: Die Handlung legte Dateien an, änderte, verschob oder löschte sie.
+        beispiel: Zeichnungen im Projektordner werden überschrieben.
+      - code: K05
+        name_de: Web und Browsen
+        name_en: Web and browsing
+        definition: Die Handlung wirkte über einen Browser oder fremde Webdienste.
+        beispiel: Ein Agent füllt auf einer Lieferantenseite ein Bestellformular aus.
+      - code: K06
+        name_de: Code und Deployment
+        name_en: Code and deployment
+        definition: Die Handlung änderte Programmcode, Infrastruktur oder lieferte Software aus.
+        beispiel: Ein Agent spielt eine Migration auf die Produktivumgebung.
+      - code: K07
+        name_de: Physisch
+        name_en: Physical
+        definition: Die Handlung bewegte eine Maschine, einen Roboter oder ein Fahrzeug.
+        beispiel: Ein Roboterarm fährt eine Bahn, die nicht freigegeben war.
+      - code: K08
+        name_de: Nur Text an Nutzer
+        name_en: Text to user only
+        definition: Es gab keine eigene Handlung; der Schaden entstand, weil ein Mensch der Ausgabe folgte.
+        beispiel: Ein Mitarbeiter übernimmt eine falsche Toleranzangabe aus dem Chat.

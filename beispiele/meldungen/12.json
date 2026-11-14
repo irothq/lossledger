@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-8a41c8127654cc0a",
+  "deployer": "D-8e1b0a1f2f1c5fde870866d6a3ead0fb556d5c0601f0ef159c100ac0aa7d43d3",
+  "verwaltung": "sha256:2b9082497545c90e5894700684bcec828f7fadcddb20aab76e9bba052893aa03",
+  "tag": "2026-09-22",
+  "exposition_monat": "2026-09",
+  "agent": {
+    "modell": "beispiel-modell-c",
+    "modell_version": "2.0",
+    "anbieter": "Beispielanbieter C",
+    "aufgabe": "AB-IT-DEPLOY-01"
+  },
+  "einordnung": {
+    "F": "F05",
+    "U": "U03",
+    "K": "K06",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB03",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD03",
+    "AL": "AL02",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Der Agent wiederholte einen fehlschlagenden Build über Nacht 600-mal; zusätzliche Rechenkosten."
+}

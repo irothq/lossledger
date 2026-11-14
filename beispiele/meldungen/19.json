@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-78249a1a7d7d6540",
+  "deployer": "D-5e6ce377a9504f0bf918503e20f8578775720680b5771b21d592afa9ee980cad",
+  "verwaltung": "sha256:7c7ce41e47b361f88a0ecf790bd569d9fe25b5cd6bddd8857a76d94515aee2fb",
+  "tag": "2026-10-06",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.1",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U04",
+    "K": "K01",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB02",
+    "SR": "SR01",
+    "AF": "AF01",
+    "AD": "AD01",
+    "AL": "AL02",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Nachbestellung beim teureren Zweitlieferanten, weil die Liste der Rahmenverträge fehlte; geringe Preisdifferenz."
+}

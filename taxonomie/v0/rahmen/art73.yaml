@@ -1,0 +1,36 @@
+# Bezeichnungen wörtlich aus einem fremden Werk (quelle_url). Rechte bei dessen Herausgeber;
+# nicht von den Lizenzen dieses Repositorys erfasst. Labels quoted verbatim from a third-party
+# work (quelle_url); rights remain with its publisher; not covered by this repository's licenses.
+id: art73
+titel: "EU-Kommission, ENTWURF Reporting Template 'Incident Report for Serious Incidents under the AI Act (High-risk AI systems)', Version 1.0.0, und Art. 3 Nr. 49 KI-Verordnung"
+quelle_url: "https://digital-strategy.ec.europa.eu/en/consultations/ai-act-commission-issues-draft-guidance-and-reporting-template-serious-ai-incidents-and-seeks"
+abgerufen: "2026-11-06"
+wortlaut: true
+stand: "Entwurf vom 26.09.2025 (Konsultation bis 07.11.2025); eine Endfassung war am 06.11.2026 nicht zu finden. Art. 3 Nr. 49 aus EUR-Lex, ABl. L 2024/1689."
+anmerkung: "Template-PDF ec.europa.eu/newsroom/dae/redirection/document/119623, als Text gelesen. Feldnummern sind die des Templates; Unterfelder (a, b, …) als Punkt-Code. Ob Art. 73 ab 02.08.2026 gilt oder durch den Digital Omnibus verschoben wurde, ist nicht geprüft."
+eintraege:
+  - {code: "1.2b", art: feld, name: "Date of incident"}
+  - {code: "1.2c", art: feld, name: "Date and time of detection of the incident"}
+  - {code: "1.2e", art: feld, name: "Type of report"}
+  - {code: "1.2g", art: feld, name: "Classification of serious incident"}
+  - {code: "1.3.1", art: feld, name: "Submitter of the report"}
+  - {code: "1.3.5", art: feld, name: "Information about other incident obligations"}
+  - {code: "2.2c", art: feld, name: "Model"}
+  - {code: "2.2g", art: feld, name: "Software version"}
+  - {code: "3.1", art: feld, name: "Nature of incident (what went wrong, effects, likely causality)"}
+  - {code: "3.2a", art: feld, name: "Estimated number of users affected"}
+  - {code: "3.2b", art: feld, name: "Operator of system at the time of the incident"}
+  - {code: "3.2c", art: feld, name: "Remedial actions taken subsequent to the incident"}
+  - {code: "4.2a", art: feld, name: "Evaluation of possible root causes / causative factors and conclusion"}
+  - {code: "1.2g:death", art: wert, name: "Death"}
+  - {code: "1.2g:health", art: wert, name: "Harm to a person’s health"}
+  - {code: "1.2g:ci_management", art: wert, name: "Disruption of the management of critical infrastructure"}
+  - {code: "1.2g:ci_operation", art: wert, name: "Disruption of the operation of critical infrastructure"}
+  - {code: "1.2g:fundamental_rights", art: wert, name: "Infringement of obligations under Union law intended to protect fundamental rights"}
+  - {code: "1.2g:property", art: wert, name: "Harm to property"}
+  - {code: "1.2g:environment", art: wert, name: "Harm to environment"}
+  - {code: "1.2g:other", art: wert, name: "All other reportable incidents"}
+  - {code: "3(49)(a)", art: wert, name: "the death of a person, or serious harm to a person’s health"}
+  - {code: "3(49)(b)", art: wert, name: "a serious and irreversible disruption of the management or operation of critical infrastructure"}
+  - {code: "3(49)(c)", art: wert, name: "the infringement of obligations under Union law intended to protect fundamental rights"}
+  - {code: "3(49)(d)", art: wert, name: "serious harm to property or the environment"}

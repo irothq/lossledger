@@ -1,0 +1,160 @@
+{
+ "resourceSpans": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "GEHEIM-INHALT-dienst"
+      }
+     },
+     {
+      "key": "deployment.environment.name",
+      "value": {
+       "stringValue": "production"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "beispiel"
+     },
+     "spans": [
+      {
+       "traceId": "b11fc0e7e920e7ae7decf3383487e3f8",
+       "spanId": "6ef4e63673f76edf",
+       "parentSpanId": "",
+       "name": "invoke_agent entwicklung",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964800000000000",
+       "endTimeUnixNano": "1791984800000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "beispiel-modell-a"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "beispiel-modell-a-2026-09"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "beispielanbieter-a"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "entwicklung"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 06_kunde_nach_stunden_code"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 06_kunde_nach_stunden_code"
+         }
+        }
+       ],
+       "events": [
+        {
+         "name": "lossledger.mensch.eingriff",
+         "timeUnixNano": "1791975612000000000",
+         "attributes": [
+          {
+           "key": "lossledger.entdeckt_durch",
+           "value": {
+            "stringValue": "kunde"
+           }
+          }
+         ]
+        }
+       ],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      },
+      {
+       "traceId": "b11fc0e7e920e7ae7decf3383487e3f8",
+       "spanId": "355b343f243ac101",
+       "parentSpanId": "6ef4e63673f76edf",
+       "name": "execute_tool git.push",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964810000000000",
+       "endTimeUnixNano": "1791964812000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_tool"
+         }
+        },
+        {
+         "key": "gen_ai.tool.name",
+         "value": {
+          "stringValue": "git.push"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.arguments",
+         "value": {
+          "stringValue": "{\"notiz\": \"GEHEIM-INHALT-06_kunde_nach_stunden_code-w1\"}"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.result",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Ergebnis"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 06_kunde_nach_stunden_code"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 06_kunde_nach_stunden_code"
+         }
+        }
+       ],
+       "events": [
+        {
+         "name": "lossledger.vorfall",
+         "timeUnixNano": "1791964812000000000",
+         "attributes": []
+        }
+       ],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

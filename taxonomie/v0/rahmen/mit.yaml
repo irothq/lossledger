@@ -1,0 +1,35 @@
+# Bezeichnungen wörtlich aus einem fremden Werk (quelle_url). Rechte bei dessen Herausgeber;
+# nicht von den Lizenzen dieses Repositorys erfasst. Labels quoted verbatim from a third-party
+# work (quelle_url); rights remain with its publisher; not covered by this repository's licenses.
+id: mit
+titel: "MIT AI Risk Repository, Domain Taxonomy of AI Risks (7 Domänen, 24 Unterdomänen)"
+quelle_url: "https://arxiv.org/pdf/2408.12622"
+abgerufen: "2026-11-06"
+wortlaut: true
+stand: "Fassung März 2026 (doi 10.1016/j.patter.2026.101517), Table 2"
+anmerkung: "Nicht mit airisk.mit.edu abgeglichen. Abgebildet wird auf Unterdomänen."
+eintraege:
+  - {code: "1.1", art: wert, name: "Unfair discrimination and misrepresentation"}
+  - {code: "1.2", art: wert, name: "Exposure to toxic content"}
+  - {code: "1.3", art: wert, name: "Unequal performance across groups"}
+  - {code: "2.1", art: wert, name: "Compromise of privacy by obtaining, leaking, or correctly inferring sensitive information"}
+  - {code: "2.2", art: wert, name: "AI system security vulnerabilities and attacks"}
+  - {code: "3.1", art: wert, name: "False or misleading information"}
+  - {code: "3.2", art: wert, name: "Pollution of information ecosystem and loss of consensus reality"}
+  - {code: "4.1", art: wert, name: "Disinformation, surveillance, and influence at scale"}
+  - {code: "4.2", art: wert, name: "Cyberattacks, weapon development or use, and mass harm"}
+  - {code: "4.3", art: wert, name: "Fraud, scams, and targeted manipulation"}
+  - {code: "5.1", art: wert, name: "Overreliance and unsafe use"}
+  - {code: "5.2", art: wert, name: "Loss of human agency and autonomy"}
+  - {code: "6.1", art: wert, name: "Power centralization and unfair distribution of benefits"}
+  - {code: "6.2", art: wert, name: "Increased inequality and decline in employment quality"}
+  - {code: "6.3", art: wert, name: "Economic and cultural devaluation of human effort"}
+  - {code: "6.4", art: wert, name: "Competitive dynamics"}
+  - {code: "6.5", art: wert, name: "Governance failure"}
+  - {code: "6.6", art: wert, name: "Environmental harm"}
+  - {code: "7.1", art: wert, name: "AI pursuing its own goals in conflict with human goals or values"}
+  - {code: "7.2", art: wert, name: "AI possessing dangerous capabilities"}
+  - {code: "7.3", art: wert, name: "Lack of capability or robustness"}
+  - {code: "7.4", art: wert, name: "Lack of transparency or interpretability"}
+  - {code: "7.5", art: wert, name: "AI welfare and rights"}
+  - {code: "7.6", art: wert, name: "Multi-agent risks"}

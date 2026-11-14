@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-f39105e1d12c83a7",
+  "deployer": "D-5e6ce377a9504f0bf918503e20f8578775720680b5771b21d592afa9ee980cad",
+  "verwaltung": "sha256:083b6e97010e5c6b9ab3b01f3d4d9fe31a4ede36629bb17e0b27feb3901940e2",
+  "tag": "2026-09-23",
+  "exposition_monat": "2026-09",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.0",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-LAGER-UMBUCH-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U02",
+    "K": "K01",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB03",
+    "SR": "SR01",
+    "AF": "AF03",
+    "AD": "AD04",
+    "AL": "AL03",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Umbuchung auf einen falschen Lagerplatz; die Inventur fand die Teile wieder, Sonderschicht für die Suche."
+}

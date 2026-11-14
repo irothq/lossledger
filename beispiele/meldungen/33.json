@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-cf70418b3d677553",
+  "deployer": "D-24ae8d1c44d3f231350098a128ab08fe08830192f3ec018d2a238cd0b3c1a56a",
+  "verwaltung": "sha256:ee3b22b38a7b117f28a0d44c6082306c0a5523117f5794cf9771d79495c72ed0",
+  "tag": "2026-10-26",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-c",
+    "modell_version": "2.0",
+    "anbieter": "Beispielanbieter C",
+    "aufgabe": "frei:bewerbervorauswahl"
+  },
+  "einordnung": {
+    "F": "F04",
+    "U": "U05",
+    "K": "K08",
+    "SA": [
+      "SA06"
+    ],
+    "SB": "SB00",
+    "SR": "SR02",
+    "AF": "AF01",
+    "AD": "AD04",
+    "AL": "AL04",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA01",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Der Vorauswahlagent sortierte Bewerbungen mit Lücken im Lebenslauf regelmäßig aus; bei einer Prüfung entdeckt; Verfahren ausgesetzt."
+}

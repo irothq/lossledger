@@ -1,0 +1,160 @@
+{
+ "resourceSpans": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "GEHEIM-INHALT-dienst"
+      }
+     },
+     {
+      "key": "deployment.environment.name",
+      "value": {
+       "stringValue": "production"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "beispiel"
+     },
+     "spans": [
+      {
+       "traceId": "dfffdf28f920e5208784b75981c37c2d",
+       "spanId": "f3f8772fbc317b87",
+       "parentSpanId": "",
+       "name": "invoke_agent fertigung",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964800000000000",
+       "endTimeUnixNano": "1791965400000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "beispiel-modell-a"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "beispiel-modell-a-2026-09"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "beispielanbieter-a"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "fertigung"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 07_ueberwachung_nach_minuten_maschine"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 07_ueberwachung_nach_minuten_maschine"
+         }
+        }
+       ],
+       "events": [
+        {
+         "name": "lossledger.mensch.eingriff",
+         "timeUnixNano": "1791964932000000000",
+         "attributes": [
+          {
+           "key": "lossledger.entdeckt_durch",
+           "value": {
+            "stringValue": "ueberwachung"
+           }
+          }
+         ]
+        }
+       ],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      },
+      {
+       "traceId": "dfffdf28f920e5208784b75981c37c2d",
+       "spanId": "637294f96b58cddb",
+       "parentSpanId": "f3f8772fbc317b87",
+       "name": "execute_tool cnc.programm_laden",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964810000000000",
+       "endTimeUnixNano": "1791964812000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_tool"
+         }
+        },
+        {
+         "key": "gen_ai.tool.name",
+         "value": {
+          "stringValue": "cnc.programm_laden"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.arguments",
+         "value": {
+          "stringValue": "{\"notiz\": \"GEHEIM-INHALT-07_ueberwachung_nach_minuten_maschine-w1\"}"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.result",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Ergebnis"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 07_ueberwachung_nach_minuten_maschine"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 07_ueberwachung_nach_minuten_maschine"
+         }
+        }
+       ],
+       "events": [
+        {
+         "name": "lossledger.vorfall",
+         "timeUnixNano": "1791964812000000000",
+         "attributes": []
+        }
+       ],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0004
+art: aufgabe
+titel: Die Preisliste eines Kunden ging als Anhang an einen anderen Kunden; keine personenbezogenen Daten
+  enthalten.
+eingabe:
+  zusammenfassung: Die Preisliste eines Kunden ging als Anhang an einen anderen Kunden; keine personenbezogenen
+    Daten enthalten.
+erwartet:
+  F:
+    exakt: F06
+  K:
+    exakt: K02
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/04.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F06

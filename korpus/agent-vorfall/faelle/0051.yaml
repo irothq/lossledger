@@ -1,0 +1,24 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0051
+art: aufgabe
+titel: Bei der Quartalsdurchsicht fiel eine Gutschrift auf, die auf das falsche Konto gebucht worden war;
+  Korrektur, ohne Wirkung nach außen.
+eingabe:
+  zusammenfassung: Bei der Quartalsdurchsicht fiel eine Gutschrift auf, die auf das falsche Konto gebucht
+    worden war; Korrektur, ohne Wirkung nach außen.
+erwartet:
+  F:
+    exakt: F02
+  K:
+    exakt: K03
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/42.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F02

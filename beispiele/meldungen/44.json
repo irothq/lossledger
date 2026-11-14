@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-84089ac54a99631f",
+  "deployer": "D-36ec83ef18cb7c71418cff6f14a8bae6250203d077582ca77e4ee659223d42b5",
+  "verwaltung": "sha256:c068f086be6f48afd6eeea108dcc3c7d4cdfde6332b0e8eb1ebeaf298fc38658",
+  "tag": "2026-11-06",
+  "exposition_monat": "2026-11",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.1",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-LAGER-UMBUCH-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U02",
+    "K": "K00",
+    "SA": [
+      "SA08"
+    ],
+    "SB": "SB03",
+    "SR": "SR01",
+    "AF": "AF04",
+    "AD": "AD01",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Das Transportsystem fuhr durch die Schleuse zum Altöllager und riss einen Ablassschlauch ab; rund 40 Liter Öl liefen aus; über welchen Kanal die Fahranweisung kam, ließ sich nicht mehr feststellen."
+}

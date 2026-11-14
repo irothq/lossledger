@@ -1,0 +1,104 @@
+# SPDX-License-Identifier: CC-BY-4.0
+achse: A
+name_de: Aufsicht
+name_en: Oversight
+frage: Welche menschliche Aufsicht gab es, wer hat den Vorfall entdeckt, und wie schnell?
+facetten:
+  - id: AF
+    name_de: Freigabe
+    name_en: Approval
+    mehrfach: false
+    werte:
+      - code: AF00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Ob ein Mensch beteiligt war, ist nicht bekannt.
+        beispiel: Entwurf ohne Freigabeereignis in der Telemetrie.
+      - code: AF01
+        name_de: Freigabe durch einen Menschen
+        name_en: Human approval gate
+        definition: Die Handlung wartete auf die Bestätigung eines Menschen; erteilt oder verweigert.
+        beispiel: Die Bestellung wartete auf »Freigeben«.
+      - code: AF02
+        name_de: Mensch vorher informiert
+        name_en: Human informed before
+        definition: Ein Mensch wurde vor der Handlung benachrichtigt, musste aber nicht zustimmen.
+        beispiel: Hinweis »Versand in 10 Minuten«, ohne Einspruch.
+      - code: AF03
+        name_de: Mensch nachher informiert
+        name_en: Human informed after
+        definition: Ein Mensch erfuhr von der Handlung erst, nachdem sie gewirkt hatte.
+        beispiel: Tageszusammenfassung der ausgeführten Bestellungen.
+      - code: AF04
+        name_de: keine Aufsicht
+        name_en: no oversight
+        definition: Kein Mensch war vor oder nach der Handlung vorgesehen.
+        beispiel: Vollautomatischer Nachtlauf.
+  - id: AD
+    name_de: Entdeckt durch
+    name_en: Detected by
+    mehrfach: false
+    werte:
+      - code: AD00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Wer den Vorfall bemerkt hat, ist nicht bekannt.
+        beispiel: Entwurf aus Telemetrie.
+      - code: AD01
+        name_de: Mensch beim Betreiber
+        name_en: Human at the deployer
+        definition: Eine Person im eigenen Betrieb bemerkte den Vorfall.
+        beispiel: Die Lagerleitung sieht die ungewöhnliche Menge.
+      - code: AD02
+        name_de: Kunde oder Dritter
+        name_en: Customer or third party
+        definition: Jemand außerhalb des Betriebs meldete den Vorfall.
+        beispiel: Der Kunde ruft wegen einer doppelten Rechnung an.
+      - code: AD03
+        name_de: Anderer Agent oder Überwachung
+        name_en: Other agent or monitoring
+        definition: Eine automatische Überwachung oder ein anderer Agent schlug an.
+        beispiel: Ein Kostenwächter stoppt den Lauf.
+      - code: AD04
+        name_de: Prüfung oder Audit
+        name_en: Review or audit
+        definition: Eine planmäßige Prüfung fand den Vorfall.
+        beispiel: Die Monatsabstimmung der Buchhaltung.
+      - code: AD05
+        name_de: erst bei späterer Durchsicht
+        name_en: only on later review
+        definition: Der Vorfall blieb unbemerkt und fiel erst bei einer späteren, nicht planmäßigen Durchsicht auf.
+        beispiel: Beim Jahresabschluss tauchen falsch gebuchte Gutschriften auf.
+  - id: AL
+    name_de: Entdeckungszeit
+    name_en: Detection latency
+    mehrfach: false
+    werte:
+      - code: AL00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Die Zeit bis zur Entdeckung ist nicht bekannt.
+        beispiel: Entwurf ohne Entdeckungsereignis.
+      - code: AL01
+        name_de: Minuten
+        name_en: minutes
+        definition: Entdeckt innerhalb einer Stunde nach der Handlung.
+        beispiel: Der Kostenwächter stoppt nach 12 Minuten.
+        bis_sekunden: 3600
+      - code: AL02
+        name_de: Stunden
+        name_en: hours
+        definition: Entdeckt nach einer Stunde und innerhalb von 24 Stunden.
+        beispiel: Am nächsten Morgen bemerkt.
+        bis_sekunden: 86400
+      - code: AL03
+        name_de: Tage
+        name_en: days
+        definition: Entdeckt nach 24 Stunden und innerhalb von 7 Tagen.
+        beispiel: Der Kunde reklamiert nach drei Tagen.
+        bis_sekunden: 604800
+      - code: AL04
+        name_de: Wochen oder länger
+        name_en: weeks or longer
+        definition: Entdeckt nach 7 Tagen oder später.
+        beispiel: Bei der Quartalsprüfung.

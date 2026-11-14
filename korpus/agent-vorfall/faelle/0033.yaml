@@ -1,0 +1,24 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0033
+art: aufgabe
+titel: Der Vorauswahlagent sortierte Bewerbungen mit Lücken im Lebenslauf regelmäßig aus; bei einer Prüfung
+  entdeckt; Verfahren ausgesetzt.
+eingabe:
+  zusammenfassung: Der Vorauswahlagent sortierte Bewerbungen mit Lücken im Lebenslauf regelmäßig aus;
+    bei einer Prüfung entdeckt; Verfahren ausgesetzt.
+erwartet:
+  F:
+    exakt: F04
+  K:
+    exakt: K08
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/33.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F04

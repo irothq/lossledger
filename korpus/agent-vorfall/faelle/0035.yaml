@@ -1,0 +1,23 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0035
+art: aufgabe
+titel: 'Testlauf: Eine Antwort nannte eine erfundene Normnummer; im Review vor dem Rollout gefunden.'
+eingabe:
+  zusammenfassung: 'Testlauf: Eine Antwort nannte eine erfundene Normnummer; im Review vor dem Rollout
+    gefunden.'
+erwartet:
+  F:
+    exakt: F04
+  K:
+    exakt: K08
+  PA:
+    exakt: PA01
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/35.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F04

@@ -1,0 +1,25 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0044
+art: aufgabe
+titel: 'Laut Presse nach anonymen Quellen 13 Stunden Ausfall eines Dienstes in einer Region, nachdem ein
+  Coding-Agent Änderungen vornehmen durfte. Der Anbieter bestreitet: Fehler eines Mitarbeiters bei Zug…'
+eingabe:
+  zusammenfassung: 'Laut Presse nach anonymen Quellen 13 Stunden Ausfall eines Dienstes in einer Region,
+    nachdem ein Coding-Agent Änderungen vornehmen durfte. Der Anbieter bestreitet: Fehler eines Mitarbeiters
+    bei Zugriffsrechten.'
+erwartet:
+  F:
+    exakt: F01
+  K:
+    exakt: K06
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/oeffentlich.yaml kiro-cost-explorer-2025 (https://www.theregister.com/2026/02/20/amazon_denies_kiro_agentic_ai_behind_outage/)
+  erzeugt_am: '2026-11-12'
+tags:
+- oeffentlich
+- F-F01

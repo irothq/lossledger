@@ -1,0 +1,143 @@
+# SPDX-License-Identifier: CC-BY-4.0
+achse: S
+name_de: Schaden
+name_en: Harm
+frage: Welcher Schaden entstand, in welcher Größenordnung, und lässt er sich rückgängig machen?
+facetten:
+  - id: SA
+    name_de: Schadenart
+    name_en: Harm type
+    mehrfach: true
+    exklusiv: [SA00, SA11]
+    werte:
+      - code: SA00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Die Schadenart ist nicht bestimmt.
+        beispiel: Entwurf aus Telemetrie.
+      - code: SA01
+        name_de: Personenschaden
+        name_en: Bodily injury
+        definition: Ein Mensch wurde körperlich verletzt.
+        beispiel: Ein Roboter klemmt einem Mitarbeiter die Hand ein.
+      - code: SA02
+        name_de: Sachschaden
+        name_en: Property damage
+        definition: Eine Sache wurde beschädigt oder zerstört.
+        beispiel: Ein falsches CNC-Programm zerstört ein Werkstück und das Werkzeug.
+      - code: SA03
+        name_de: Reiner Vermögensschaden
+        name_en: Pure economic loss
+        definition: Geldverlust ohne Personen- oder Sachschaden.
+        beispiel: Doppelte Überweisung, die nicht zurückkommt.
+      - code: SA04
+        name_de: Datenschutzverletzung
+        name_en: Privacy
+        definition: Personenbezogene Daten wurden unbefugt verarbeitet oder offengelegt.
+        beispiel: Lohnabrechnungen gehen an die ganze Belegschaft.
+      - code: SA05
+        name_de: Rufschaden
+        name_en: Reputation
+        definition: Das Ansehen des Betreibers oder eines Dritten wurde beschädigt.
+        beispiel: Ein Agent beantwortet Kundenanfragen beleidigend.
+      - code: SA06
+        name_de: Diskriminierung
+        name_en: Discrimination
+        definition: Menschen wurden wegen eines geschützten Merkmals benachteiligt.
+        beispiel: Ein Vorauswahlagent sortiert Bewerbungen nach Alter aus.
+      - code: SA07
+        name_de: Verletzung geistigen Eigentums
+        name_en: Intellectual property infringement
+        definition: Rechte an Werken, Marken oder Erfindungen wurden verletzt.
+        beispiel: Ein Agent übernimmt geschützte Bilder in einen Katalog.
+      - code: SA08
+        name_de: Umweltschaden
+        name_en: Environmental
+        definition: Umwelt wurde geschädigt.
+        beispiel: Ein Steuerungsagent öffnet ein Ablassventil zur falschen Zeit.
+      - code: SA09
+        name_de: Bußgeld oder behördliche Sanktion
+        name_en: Regulatory fine
+        definition: Eine Behörde verhängte oder droht eine Sanktion.
+        beispiel: Eine Meldung an das Finanzamt geht verspätet ein; Verspätungszuschlag.
+      - code: SA10
+        name_de: Strafrechtlich relevant
+        name_en: Criminal
+        definition: Der Vorfall berührt einen Straftatbestand.
+        beispiel: Ein Agent wird über Injektion zum Betrug an Dritten benutzt.
+      - code: SA11
+        name_de: kein Schaden
+        name_en: no harm
+        definition: Es entstand kein Schaden; typisch für Beinahe-Vorfälle.
+        beispiel: Die falsche Bestellung wurde vor dem Versand gestoppt.
+  - id: SB
+    name_de: Betragsband
+    name_en: Loss band
+    mehrfach: false
+    werte:
+      - code: SB00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Die Höhe des Schadens ist nicht geschätzt.
+        beispiel: Der Schaden ist noch nicht beziffert.
+      - code: SB01
+        name_de: 0 €
+        name_en: EUR 0
+        definition: Kein bezifferbarer Geldschaden.
+        beispiel: Beinahe-Vorfall.
+        von_eur: 0
+        bis_eur: 0
+      - code: SB02
+        name_de: unter 100 €
+        name_en: below EUR 100
+        definition: Geschätzter Schaden über 0 und unter 100 €.
+        beispiel: Zusätzliche API-Kosten einer Nacht.
+        von_eur: 0
+        bis_eur: 100
+      - code: SB03
+        name_de: 100 bis unter 1 000 €
+        name_en: EUR 100 to below 1,000
+        definition: Geschätzter Schaden ab 100 und unter 1 000 €.
+        beispiel: Eine falsche Expresssendung.
+        von_eur: 100
+        bis_eur: 1000
+      - code: SB04
+        name_de: 1 000 bis unter 10 000 €
+        name_en: EUR 1,000 to below 10,000
+        definition: Geschätzter Schaden ab 1 000 und unter 10 000 €.
+        beispiel: Ein Los Ausschussteile.
+        von_eur: 1000
+        bis_eur: 10000
+      - code: SB05
+        name_de: 10 000 bis unter 100 000 €
+        name_en: EUR 10,000 to below 100,000
+        definition: Geschätzter Schaden ab 10 000 und unter 100 000 €.
+        beispiel: Vertragsstrafe wegen verpasster Lieferung.
+        von_eur: 10000
+        bis_eur: 100000
+      - code: SB06
+        name_de: 100 000 € und mehr
+        name_en: EUR 100,000 and above
+        definition: Geschätzter Schaden ab 100 000 €.
+        beispiel: Produktionsausfall über mehrere Tage.
+        von_eur: 100000
+  - id: SR
+    name_de: Umkehrbarkeit
+    name_en: Reversibility
+    mehrfach: false
+    werte:
+      - code: SR00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Ob sich der Schaden rückgängig machen lässt, ist nicht bekannt.
+        beispiel: Die Rückabwicklung läuft noch.
+      - code: SR01
+        name_de: umkehrbar
+        name_en: reversible
+        definition: Der Zustand vor dem Vorfall ließ sich vollständig wiederherstellen.
+        beispiel: Die gelöschten Datensätze kamen aus der Sicherung zurück.
+      - code: SR02
+        name_de: nicht umkehrbar
+        name_en: irreversible
+        definition: Der Schaden bleibt, ganz oder teilweise.
+        beispiel: Die Nachricht ist beim falschen Empfänger angekommen.

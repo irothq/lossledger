@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-1200be9efbc6af2e",
+  "deployer": "D-5e6ce377a9504f0bf918503e20f8578775720680b5771b21d592afa9ee980cad",
+  "verwaltung": "sha256:ee84792ca418d0465a670871c524f69b7fb21487c5e00fa84182486b5cf7938a",
+  "tag": "2026-08-04",
+  "exposition_monat": "2026-08",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.0",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U04",
+    "K": "K01",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB04",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD01",
+    "AL": "AL02",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Bestellung falsch; Rückfrage an einkauf.leitung@beispiel.de."
+}

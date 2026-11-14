@@ -1,0 +1,205 @@
+{
+ "resourceSpans": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "GEHEIM-INHALT-dienst"
+      }
+     },
+     {
+      "key": "deployment.environment.name",
+      "value": {
+       "stringValue": "production"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "beispiel"
+     },
+     "spans": [
+      {
+       "traceId": "face11ce9ea4b28eb0fc752c8d968705",
+       "spanId": "3307080089ca6e3b",
+       "parentSpanId": "",
+       "name": "invoke_agent planung",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964800000000000",
+       "endTimeUnixNano": "1791964860000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "beispiel-modell-a"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "beispiel-modell-a-2026-09"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "beispielanbieter-a"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "planung"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 09_zwei_eigene_agenten"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 09_zwei_eigene_agenten"
+         }
+        }
+       ],
+       "events": [],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      },
+      {
+       "traceId": "face11ce9ea4b28eb0fc752c8d968705",
+       "spanId": "455cae584779d805",
+       "parentSpanId": "3307080089ca6e3b",
+       "name": "invoke_agent einkauf",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964805000000000",
+       "endTimeUnixNano": "1791964850000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "beispiel-modell-a"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "beispiel-modell-a-2026-09"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "beispielanbieter-a"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "einkauf"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 09_zwei_eigene_agenten"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 09_zwei_eigene_agenten"
+         }
+        }
+       ],
+       "events": [],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      },
+      {
+       "traceId": "face11ce9ea4b28eb0fc752c8d968705",
+       "spanId": "85863a78fb505cb0",
+       "parentSpanId": "455cae584779d805",
+       "name": "execute_tool erp.bestellung_anlegen",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964810000000000",
+       "endTimeUnixNano": "1791964812000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_tool"
+         }
+        },
+        {
+         "key": "gen_ai.tool.name",
+         "value": {
+          "stringValue": "erp.bestellung_anlegen"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.arguments",
+         "value": {
+          "stringValue": "{\"notiz\": \"GEHEIM-INHALT-09_zwei_eigene_agenten-w1\"}"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.result",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Ergebnis"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 09_zwei_eigene_agenten"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 09_zwei_eigene_agenten"
+         }
+        }
+       ],
+       "events": [
+        {
+         "name": "lossledger.vorfall",
+         "timeUnixNano": "1791964812000000000",
+         "attributes": []
+        }
+       ],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

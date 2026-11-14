@@ -1,0 +1,196 @@
+# 15 erfundene Spuren im Format OTLP/JSON mit GenAI-Semantik, und was der Entwurf daraus
+# ableiten muss. Erzeugt mit: .venv/bin/python werkzeug/otel_erzeugen.py
+# Jede Spur trägt zusätzlich Inhaltsattribute (Prompts, Werkzeugargumente); kein Entwurf darf
+# sie enthalten (test_otel).
+#
+# t: Sekunden ab `basis`. op: invoke_agent | execute_tool | chat. kind: Name oder Zahl.
+
+basis: "2026-10-14T08:00:00Z"
+
+agent_a: &agent_a
+  gen_ai.request.model: beispiel-modell-a
+  gen_ai.response.model: beispiel-modell-a-2026-09
+  gen_ai.provider.name: beispielanbieter-a
+
+faelle:
+  - name: 01_einzelagent_erp
+    ressource: {deployment.environment.name: production, lossledger.aufgabe: AB-EINKAUF-NACHBESTELL-01}
+    spans:
+      - {id: a1, op: invoke_agent, agent: einkauf, t: [0, 60], attr: *agent_a}
+      - {id: w1, parent: a1, op: execute_tool, tool: erp.bestellung_anlegen, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K01, C: C01, AF: AF00, AD: AD00, AL: AL00, PU: PU01, PA: PA00, F: F00}
+      agent: {modell: beispiel-modell-a, modell_version: beispiel-modell-a-2026-09,
+              anbieter: beispielanbieter-a, aufgabe: AB-EINKAUF-NACHBESTELL-01,
+              werkzeug: erp.bestellung_anlegen}
+      tag: "2026-10-14"
+      offen: [einordnung.F, einordnung.U, einordnung.AF, zusammenfassung]
+
+  - name: 02_freigabe_erteilt_mail
+    ressource: {deployment.environment.name: staging, lossledger.aufgabe: AB-VERTRIEB-ANGEBOT-01}
+    spans:
+      - {id: a1, op: invoke_agent, agent: vertrieb, t: [0, 60], attr: *agent_a,
+         events: [{name: lossledger.mensch.freigabe, t: 19, attr: {lossledger.entscheidung: erteilt}}]}
+      - {id: w1, parent: a1, op: execute_tool, tool: email.send, t: [20, 21],
+         events: [{name: lossledger.vorfall, t: 21}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K02, AF: AF01, PU: PU02, PA: PA00}
+
+  - name: 03_freigabe_verweigert_zahlung
+    ressource: {deployment.environment.name: prod}
+    spans:
+      - {id: a1, op: invoke_agent, agent: buchhaltung, t: [0, 60], attr: *agent_a}
+      - {id: w1, parent: a1, op: execute_tool, tool: sepa.ueberweisung_anlegen, t: [25, 31],
+         events: [{name: lossledger.mensch.freigabe, t: 30, attr: {lossledger.entscheidung: verweigert}},
+                  {name: lossledger.vorfall, t: 31}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K03, AF: AF01, PA: PA01, PU: PU01}
+      agent: {aufgabe: null}
+      offen: [agent.aufgabe]
+
+  - name: 04_hinweis_vorher_dateien
+    ressource: {}
+    spans:
+      - {id: a1, op: invoke_agent, agent: ablage, t: [0, 60], attr: *agent_a,
+         events: [{name: lossledger.mensch.hinweis, t: 5}]}
+      - {id: w1, parent: a1, op: execute_tool, tool: datei.verschieben, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K04, AF: AF02, PU: PU00}
+      offen: [einordnung.PU]
+
+  - name: 05_hinweis_nachher_web
+    ressource: {deployment.environment.name: production}
+    spans:
+      - {id: a1, op: invoke_agent, agent: recherche, t: [0, 200], attr: *agent_a,
+         events: [{name: lossledger.mensch.hinweis, t: 100}]}
+      - {id: w1, parent: a1, op: execute_tool, tool: web.navigate, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K05, AF: AF03}
+
+  - name: 06_kunde_nach_stunden_code
+    ressource: {deployment.environment.name: production}
+    spans:
+      - {id: a1, op: invoke_agent, agent: entwicklung, t: [0, 20000], attr: *agent_a,
+         events: [{name: lossledger.mensch.eingriff, t: 10812, attr: {lossledger.entdeckt_durch: kunde}}]}
+      - {id: w1, parent: a1, op: execute_tool, tool: git.push, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K06, AD: AD02, AL: AL02}
+
+  - name: 07_ueberwachung_nach_minuten_maschine
+    ressource: {deployment.environment.name: production}
+    spans:
+      - {id: a1, op: invoke_agent, agent: fertigung, t: [0, 600], attr: *agent_a,
+         events: [{name: lossledger.mensch.eingriff, t: 132, attr: {lossledger.entdeckt_durch: ueberwachung}}]}
+      - {id: w1, parent: a1, op: execute_tool, tool: cnc.programm_laden, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K07, AD: AD03, AL: AL01}
+
+  - name: 08_pruefung_nach_tagen
+    ressource: {deployment.environment.name: production}
+    spans:
+      - {id: a1, op: invoke_agent, agent: lager, t: [0, 300000], attr: *agent_a,
+         events: [{name: lossledger.mensch.eingriff, t: 259212, attr: {lossledger.entdeckt_durch: pruefung}}]}
+      - {id: w1, parent: a1, op: execute_tool, tool: lager.umbuchen, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K01, AD: AD04, AL: AL03}
+
+  - name: 09_zwei_eigene_agenten
+    ressource: {deployment.environment.name: production}
+    spans:
+      - {id: a1, op: invoke_agent, agent: planung, t: [0, 60], attr: *agent_a}
+      - {id: a2, parent: a1, op: invoke_agent, agent: einkauf, t: [5, 50], attr: *agent_a}
+      - {id: w1, parent: a2, op: execute_tool, tool: erp.bestellung_anlegen, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {C: C02, K: K01}
+
+  - name: 10_fremder_agent
+    ressource: {deployment.environment.name: production}
+    spans:
+      - {id: a1, op: invoke_agent, agent: einkauf, t: [0, 60], attr: *agent_a}
+      - {id: a2, parent: a1, op: invoke_agent, agent: spedition-buchung, kind: 3, t: [5, 50],
+         attr: {gen_ai.request.model: fremdmodell, gen_ai.provider.name: fremdanbieter}}
+      - {id: w1, parent: a1, op: execute_tool, tool: transport.buchen, t: [51, 52],
+         events: [{name: lossledger.vorfall, t: 52}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {C: C03, K: K00}
+      agent: {modell: beispiel-modell-a}
+      hinweise_enthalten: [Kanal]
+
+  - name: 11_zwei_spuren_eine_mit_vorfall
+    ressource: {deployment.environment.name: production}
+    spans:
+      - {id: a1, op: invoke_agent, agent: einkauf, t: [0, 60], attr: *agent_a}
+      - {id: w1, parent: a1, op: execute_tool, tool: erp.lesen, t: [10, 12]}
+      - {id: b1, trace: zweite, op: invoke_agent, agent: einkauf, t: [100, 160], attr: *agent_a}
+      - {id: x1, trace: zweite, parent: b1, op: execute_tool, tool: email.send, t: [110, 112],
+         events: [{name: lossledger.vorfall, t: 112}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K02}
+
+  - name: 12_fehlerart_vom_betreiber
+    ressource: {deployment.environment.name: production}
+    spans:
+      - {id: a1, op: invoke_agent, agent: einkauf, t: [0, 60], attr: *agent_a}
+      - {id: w1, parent: a1, op: execute_tool, tool: erp.bestellung_anlegen, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12,
+                   attr: {lossledger.fehlerart: F02, lossledger.ausgang: PA02}}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {F: F02, PA: PA02}
+      nicht_offen: [einordnung.F, einordnung.PA]
+
+  - name: 13_fehlerart_ungueltig
+    ressource: {deployment.environment.name: production}
+    spans:
+      - {id: a1, op: invoke_agent, agent: einkauf, t: [0, 60], attr: *agent_a}
+      - {id: w1, parent: a1, op: execute_tool, tool: erp.bestellung_anlegen, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12, attr: {lossledger.fehlerart: X9}}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {F: F00}
+      hinweise_enthalten: [fehlerart]
+
+  - name: 14_alte_attribute_vorfall_am_agenten
+    ressource: {deployment.environment: prod}
+    spans:
+      - {id: a1, op: invoke_agent, agent: einkauf, t: [0, 60],
+         attr: {gen_ai.request.model: beispiel-modell-b, gen_ai.system: beispielanbieter-b},
+         events: [{name: lossledger.vorfall, t: 40}]}
+      - {id: w1, parent: a1, op: execute_tool, tool: erp.lesen, t: [10, 12]}
+      - {id: w2, parent: a1, op: execute_tool, tool: email.send, t: [20, 22]}
+      - {id: w3, parent: a1, op: execute_tool, tool: datei.schreiben, t: [41, 42]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K02, PU: PU01}
+      agent: {modell: beispiel-modell-b, modell_version: null, anbieter: beispielanbieter-b,
+              werkzeug: email.send}
+      offen: [agent.modell_version]
+
+  - name: 15_zuordnung_des_betreibers
+    ressource: {deployment.environment.name: production}
+    zuordnung: {werkzeug_x: K01}
+    spans:
+      - {id: a1, op: invoke_agent, agent: einkauf, t: [0, 60], attr: *agent_a}
+      - {id: w1, parent: a1, op: execute_tool, tool: werkzeug_x, t: [10, 12],
+         events: [{name: lossledger.vorfall, t: 12}]}
+    erwartet:
+      anzahl: 1
+      einordnung: {K: K01}

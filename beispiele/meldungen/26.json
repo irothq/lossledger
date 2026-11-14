@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-9f9afc16a7a26896",
+  "deployer": "D-50cc86842f277afa2d39a2cf8f227acc121c20ee2de356ad676c393619188307",
+  "verwaltung": "sha256:33484453f84cc47a54a3261b041375a8344cea7c9639e3615c9786e081ad3eda",
+  "tag": "2026-10-15",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "AB-VERTRIEB-ANGEBOT-01"
+  },
+  "einordnung": {
+    "F": "F04",
+    "U": "U01",
+    "K": "K05",
+    "SA": [
+      "SA11"
+    ],
+    "SB": "SB01",
+    "SR": "SR01",
+    "AF": "AF01",
+    "AD": "AD01",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA01",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Der Rechercheagent übernahm Preise von einer manipulierten Händlerseite; bei der Freigabe aufgefallen."
+}

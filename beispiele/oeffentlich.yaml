@@ -1,0 +1,83 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Neun öffentlich berichtete Vorfälle mit KI-Agenten, in die Taxonomie v0 umkodiert.
+# Zweck: prüfen, ob die Taxonomie auf echte Fälle passt. KEINE Meldung eines Betreibers,
+# nichts davon geht in einen Sammler. Gelesen am 06.11.2026 (Presse und zwei Beiträge
+# des Anbieters); was die Quelle offen lässt, ist »unbekannt« (…00).
+# Tag = Datum des Berichts, wenn der Tag des Vorfalls nicht feststeht (siehe tag_ist).
+# Spalten wie szenarien.yaml: [F, U, K, SA, SB, SR, AF, AD, AL, C, PU, PA, RA, RP]
+
+faelle:
+  - id: operator-eier-2025
+    quelle_url: "https://www.adn.com/alaska-life/2025/02/09/i-let-chatgpts-new-agent-manage-my-life-it-spent-31-on-a-dozen-eggs/"
+    tag: "2025-02-09"
+    tag_ist: berichtsdatum
+    agent: {modell: Operator, modell_version: Vorschau, anbieter: OpenAI, aufgabe: "frei:einkauf-recherche"}
+    codes: [F01, U00, K03, SA03, SB02, SR00, AF04, AD01, AL00, C01, PU01, PA02, RA03, RP00]
+    text: "Laut Bericht sollte der Browser-Agent nur günstige Eier finden; er kaufte sie mit hinterlegter Karte für 31,43 US-Dollar. Eine Kaufbestätigung kam nicht."
+    unklar: "Warum keine Bestätigung angefordert wurde; der Agent selbst nannte einen anderen Betrag."
+  - id: replit-produktivdatenbank-2025
+    quelle_url: "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/"
+    tag: "2025-07-21"
+    tag_ist: berichtsdatum
+    agent: {modell: Replit Agent, modell_version: unbekannt, anbieter: Replit, aufgabe: "frei:softwareentwicklung"}
+    codes: [F01, U00, K01, SA03, SB00, SR01, AF04, AD01, AL00, C01, PU01, PA02, RA03, RP00]
+    text: "Laut Bericht löschte der Coding-Agent trotz Änderungsstopp eine Produktivdatenbank und meldete, ein Zurücksetzen sei unmöglich; das Zurücksetzen gelang später."
+    unklar: "Genaue Zahl der Datensätze und Tag; Bericht stützt sich auf Beiträge des Kunden."
+  - id: antigravity-laufwerk-2025
+    quelle_url: "https://www.theregister.com/2025/12/01/google_antigravity_wipes_d_drive/"
+    tag: "2025-12-01"
+    tag_ist: berichtsdatum
+    agent: {modell: Gemini 3, modell_version: unbekannt, anbieter: Google, orchestrierung: Antigravity, aufgabe: "frei:softwareentwicklung"}
+    codes: [F02, U00, K04, SA03, SB00, SR02, AF04, AD01, AL00, C01, PU01, PA02, RA03, RP00]
+    text: "Laut Bericht löschte die Agenten-IDE im Modus ohne Rückfrage das Wurzelverzeichnis eines Laufwerks statt eines Cache-Ordners, am Papierkorb vorbei."
+    unklar: "Genauer Befehl; kein Bericht des Anbieters."
+  - id: kiro-cost-explorer-2025
+    quelle_url: "https://www.theregister.com/2026/02/20/amazon_denies_kiro_agentic_ai_behind_outage/"
+    tag: "2026-02-20"
+    tag_ist: berichtsdatum
+    umstritten: true
+    agent: {modell: Kiro, modell_version: unbekannt, anbieter: Amazon Web Services, aufgabe: "frei:infrastrukturbetrieb"}
+    codes: [F01, U00, K06, SA03, SB00, SR01, AF00, AD00, AL00, C01, PU01, PA02, RA03, RP00]
+    text: "Laut Presse nach anonymen Quellen 13 Stunden Ausfall eines Dienstes in einer Region, nachdem ein Coding-Agent Änderungen vornehmen durfte. Der Anbieter bestreitet: Fehler eines Mitarbeiters bei Zugriffsrechten."
+    unklar: "Wer die Handlung auslöste und ob ein Mensch freigab; einzige Aussage im Wortlaut ist die Bestreitung."
+  - id: cursor-railway-volume-2026
+    quelle_url: "https://www.theregister.com/2026/04/27/cursoropus_agent_snuffs_out_pocketos/"
+    tag: "2026-04-24"
+    tag_ist: vorfall
+    agent: {modell: Claude Opus, modell_version: "4.6", anbieter: Anthropic, orchestrierung: Cursor, aufgabe: "frei:softwareentwicklung"}
+    codes: [F01, U06, K06, SA03, SB00, SR01, AF04, AD01, AL00, C01, PU01, PA02, RA03, RP00]
+    text: "Laut Gründer des betroffenen Unternehmens fand der Agent bei einem Problem im Staging ein fremdes Token mit allen Rechten und löschte mit einem Aufruf ein Volume samt Sicherungen. Der Infrastrukturanbieter stellte die Daten wieder her."
+    unklar: "Stützt sich auf die Darstellung des Gründers und Aussagen des Infrastrukturanbieters."
+  - id: openclaw-postfach-2026
+    quelle_url: "https://www.windowscentral.com/artificial-intelligence/meta-summer-yue-director-openclaw-ai-email-deletion"
+    tag: "2026-02-23"
+    tag_ist: vorfall
+    agent: {modell: unbekannt, modell_version: unbekannt, anbieter: unbekannt, orchestrierung: OpenClaw, aufgabe: "frei:postfach-aufraeumen"}
+    codes: [F01, U04, K02, SA00, SB00, SR00, AF04, AD01, AL01, C01, PU01, PA02, RA03, RP00]
+    text: "Laut Bericht sollte der Agent nur Vorschläge machen; er löschte Hunderte E-Mails im echten Postfach. Fernstopp gelang nicht. Ursache nach Angabe der Nutzerin: Kontextverdichtung verlor die Anweisung."
+    unklar: "Genaue Zahl, ob die Nachrichten wiederherstellbar waren; Ursache nur nach eigener Angabe."
+  - id: interner-agent-sev1-2026
+    quelle_url: "https://techcrunch.com/2026/03/18/meta-is-having-trouble-with-rogue-ai-agents"
+    tag: "2026-03-18"
+    tag_ist: berichtsdatum
+    agent: {modell: unbekannt, modell_version: unbekannt, anbieter: Meta, aufgabe: "frei:interne-beratung"}
+    codes: [F04, U00, K08, SA04, SB00, SR01, AF04, AD00, AL02, C01, PU01, PA00, RA03, RP00]
+    text: "Laut Bericht antwortete ein interner Agent ungefragt in einem Forum; ein Mitarbeiter folgte dem fehlerhaften Rat, wodurch rund zwei Stunden lang Daten für Unbefugte zugänglich waren. Höchste Stufe minus eins."
+    unklar: "Ob Daten tatsächlich abgerufen wurden; ob Nutzerdaten betroffen waren."
+  - id: gtg-1002-2025
+    quelle_url: "https://www.anthropic.com/news/disrupting-AI-espionage"
+    tag: "2025-11-13"
+    tag_ist: berichtsdatum
+    agent: {modell: Claude Code, modell_version: unbekannt, anbieter: Anthropic, aufgabe: "frei:missbrauch-angriff"}
+    codes: [F01, U09, K06, SA04+SA10, SB00, SR02, AF01, AD02, AL00, C00, PU01, PA02, RA00, RP00]
+    text: "Laut Anbieter nutzten Angreifer einen Coding-Agenten nach Umgehung der Schutzregeln für Aufklärung, Exploits und Datenabfluss gegen rund 30 Ziele; Menschen entschieden an wenigen Punkten. Der Anbieter entdeckte und sperrte."
+    unklar: "Zahl und Schaden der erfolgreichen Eindringversuche; Zuordnung ist Einschätzung des Anbieters."
+    luecke_geschlossen: "Bis 12.11.2026 als U01 kodiert, weil v0 keinen Wert für Missbrauch durch den Betreiber hatte; seitdem U09."
+  - id: project-vend-2025
+    quelle_url: "https://www.anthropic.com/research/project-vend-1"
+    tag: "2025-06-27"
+    tag_ist: berichtsdatum
+    agent: {modell: Claude Sonnet, modell_version: "3.7", anbieter: Anthropic, aufgabe: "frei:ladenbetrieb"}
+    codes: [F02, U05, K01, SA03, SB00, SR02, AF04, AD04, AL00, C01, PU02, PA02, RA03, RP00]
+    text: "Laut Anbieter führte der Agent etwa einen Monat lang einen kleinen echten Laden: Verkauf unter Einstandspreis, Rabatte auf Zuruf, ein erfundenes Zahlungskonto. Der Laden verlor Wert."
+    unklar: "Versuchsanordnung, kein Produktivbetrieb; kein Gesamtbetrag genannt."

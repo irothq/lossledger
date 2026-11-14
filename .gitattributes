@@ -1,0 +1,7 @@
+korpus/** -text
+
+# Intern, nicht in der öffentlichen Ausgabe (git archive)
+PLAN.md export-ignore
+ESTADO.md export-ignore
+RELEVO.md export-ignore
+web export-ignore

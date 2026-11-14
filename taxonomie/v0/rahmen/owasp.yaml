@@ -1,0 +1,21 @@
+# Bezeichnungen wörtlich aus einem fremden Werk (quelle_url). Rechte bei dessen Herausgeber;
+# nicht von den Lizenzen dieses Repositorys erfasst. Labels quoted verbatim from a third-party
+# work (quelle_url); rights remain with its publisher; not covered by this repository's licenses.
+id: owasp
+titel: "OWASP Top 10 for Agentic Applications for 2026 (ASI01–ASI10)"
+quelle_url: "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+abgerufen: "2026-11-06"
+wortlaut: true
+stand: "veröffentlicht 09.12.2025, Quelltext Version 12.6-1"
+anmerkung: "Titel aus den Überschriften der Markdown-Quelle (github.com/GenAI-Security-Project/translations, _source). Risikokategorien, keine Vorfallfelder; daher nur Wert-Einträge."
+eintraege:
+  - {code: ASI01, art: wert, name: "Agent Goal Hijack"}
+  - {code: ASI02, art: wert, name: "Tool Misuse and Exploitation"}
+  - {code: ASI03, art: wert, name: "Identity and Privilege Abuse"}
+  - {code: ASI04, art: wert, name: "Agentic Supply Chain Vulnerabilities"}
+  - {code: ASI05, art: wert, name: "Unexpected Code Execution (RCE)"}
+  - {code: ASI06, art: wert, name: "Memory & Context Poisoning"}
+  - {code: ASI07, art: wert, name: "Insecure Inter-Agent Communication"}
+  - {code: ASI08, art: wert, name: "Cascading Failures"}
+  - {code: ASI09, art: wert, name: "Human-Agent Trust Exploitation"}
+  - {code: ASI10, art: wert, name: "Rogue Agents"}

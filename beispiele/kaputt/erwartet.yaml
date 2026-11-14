@@ -1,0 +1,12 @@
+aufgabe_formlos: does not match
+beinahe_mit_betrag: Beinahe-Vorfall (PA01) mit Schadensbetrag
+einzeln_statt_liste: 'einordnung.SA: Liste erwartet'
+email_im_text: personenbezogene Angabe vermutet (E-Mail
+exklusiv_verletzt: SA11 steht nur allein
+facette_fehlt: 'einordnung.U: fehlt'
+falsche_facette: gehört nicht zu dieser Facette
+iban_im_text: personenbezogene Angabe vermutet (IBAN
+monat_falsch: 'exposition_monat: muss der Monat'
+zu_lang: is too long
+zukunft: liegt in der Zukunft
+zusatzfeld: Additional properties are not allowed

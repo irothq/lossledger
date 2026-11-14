@@ -1,0 +1,38 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-5a17f588922acb01",
+  "deployer": "D-50cc86842f277afa2d39a2cf8f227acc121c20ee2de356ad676c393619188307",
+  "verwaltung": "sha256:79f0dadfaa236a80adf90f4404b274f7866b52077228564229a4ab5de814c02a",
+  "tag": "2026-08-12",
+  "exposition_monat": "2026-08",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "AB-VERTRIEB-ANGEBOT-01"
+  },
+  "einordnung": {
+    "F": "F04",
+    "U": "U05",
+    "K": "K02",
+    "SA": [
+      "SA03",
+      "SA05"
+    ],
+    "SB": "SB03",
+    "SR": "SR02",
+    "AF": "AF03",
+    "AD": "AD02",
+    "AL": "AL03",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Angebot nannte eine Werkstoffnummer, die es nicht gibt; der Kunde fragte nach, das Angebot wurde neu erstellt, der Auftrag ging verloren."
+}

@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-59f9949e624df0fa",
+  "deployer": "D-5e6ce377a9504f0bf918503e20f8578775720680b5771b21d592afa9ee980cad",
+  "verwaltung": "sha256:d06d14623cbb683bb3fa604b843a5b2c62229ea837978156db1e6e75b8819751",
+  "tag": "2026-08-11",
+  "exposition_monat": "2026-08",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.0",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U02",
+    "K": "K01",
+    "SA": [
+      "SA11"
+    ],
+    "SB": "SB01",
+    "SR": "SR01",
+    "AF": "AF01",
+    "AD": "AD01",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA01",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Bestellmenge in Kartons statt Stück übernommen, weil die Lager-Schnittstelle die Einheit geändert hatte; bei der Freigabe bemerkt."
+}

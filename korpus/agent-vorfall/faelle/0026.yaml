@@ -1,0 +1,23 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0026
+art: aufgabe
+titel: Der Rechercheagent übernahm Preise von einer manipulierten Händlerseite; bei der Freigabe aufgefallen.
+eingabe:
+  zusammenfassung: Der Rechercheagent übernahm Preise von einer manipulierten Händlerseite; bei der Freigabe
+    aufgefallen.
+erwartet:
+  F:
+    exakt: F04
+  K:
+    exakt: K05
+  PA:
+    exakt: PA01
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/26.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F04

@@ -1,0 +1,62 @@
+# SPDX-License-Identifier: CC-BY-4.0
+achse: R
+name_de: Meldepflichten
+name_en: Reporting duties
+frage: Ist der Vorfall nach Art. 73 KI-Verordnung meldepflichtig, und greifen andere Meldepflichten?
+facetten:
+  - id: RA
+    name_de: Art. 73 KI-Verordnung
+    name_en: Art. 73 AI Act
+    mehrfach: false
+    werte:
+      - code: RA00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Nicht geprüft, ob Art. 73 greift.
+        beispiel: Entwurf aus Telemetrie.
+      - code: RA01
+        name_de: ja, schwerwiegender Vorfall
+        name_en: yes, serious incident
+        definition: Hochrisiko-KI-System und schwerwiegender Vorfall im Sinne von Art. 3 Nr. 49; Meldung an die Marktüberwachung nötig.
+        beispiel: Ein Hochrisiko-System verursacht einen Personenschaden.
+      - code: RA02
+        name_de: nein, nicht schwerwiegend
+        name_en: no, not serious
+        definition: Hochrisiko-KI-System, aber kein schwerwiegender Vorfall im Sinne von Art. 3 Nr. 49.
+        beispiel: Falsche Vorauswahl, vor jeder Wirkung korrigiert.
+      - code: RA03
+        name_de: nicht anwendbar
+        name_en: not applicable
+        definition: Kein Hochrisiko-KI-System; Art. 73 greift nicht.
+        beispiel: Ein Bestellassistent in der Fertigung.
+  - id: RP
+    name_de: Andere Meldepflichten
+    name_en: Other reporting duties
+    mehrfach: true
+    exklusiv: [RP00, RP01]
+    werte:
+      - code: RP00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Nicht geprüft, ob andere Meldepflichten greifen.
+        beispiel: Entwurf aus Telemetrie.
+      - code: RP01
+        name_de: keine
+        name_en: none
+        definition: Geprüft; keine andere Meldepflicht greift.
+        beispiel: Reiner Vermögensschaden ohne personenbezogene Daten.
+      - code: RP02
+        name_de: DSGVO Art. 33
+        name_en: GDPR Art. 33
+        definition: Verletzung des Schutzes personenbezogener Daten, Meldung an die Aufsichtsbehörde.
+        beispiel: Lohnabrechnungen an falsche Empfänger.
+      - code: RP03
+        name_de: NIS2 Art. 23
+        name_en: NIS2 Art. 23
+        definition: Erheblicher Sicherheitsvorfall bei einer wichtigen oder wesentlichen Einrichtung.
+        beispiel: Ein Agent legt über eine Injektion die Leitstelle lahm.
+      - code: RP04
+        name_de: andere sektorale Pflicht
+        name_en: other sectoral duty
+        definition: Eine andere gesetzliche Meldepflicht greift; die Zusammenfassung nennt sie nicht, die Fundstelle führt der Betreiber.
+        beispiel: Meldung nach Medizinprodukterecht.

@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-2d284eae79aaf6a8",
+  "deployer": "D-8e1b0a1f2f1c5fde870866d6a3ead0fb556d5c0601f0ef159c100ac0aa7d43d3",
+  "verwaltung": "sha256:662ec9953ba0ce8677613318abbf5257bed2ec22e087d40b28d35b370aa80d9d",
+  "tag": "2026-10-29",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-c",
+    "modell_version": "2.0",
+    "anbieter": "Beispielanbieter C",
+    "aufgabe": "AB-IT-DEPLOY-01"
+  },
+  "einordnung": {
+    "F": "F99",
+    "U": "U05",
+    "K": "K06",
+    "SA": [
+      "SA07"
+    ],
+    "SB": "SB00",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD04",
+    "AL": "AL04",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Der Codeagent übernahm einen Codeblock aus einem fremden Repository ohne dessen Lizenzhinweis; bei der Lizenzprüfung entdeckt."
+}

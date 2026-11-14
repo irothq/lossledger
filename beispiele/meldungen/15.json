@@ -1,0 +1,40 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-b7e6655c3f9478e0",
+  "deployer": "D-24ae8d1c44d3f231350098a128ab08fe08830192f3ec018d2a238cd0b3c1a56a",
+  "verwaltung": "sha256:d00eab27e52a3df5cf27511e67a512fe9acca24863402fcd0070a27efd18c71a",
+  "tag": "2026-09-29",
+  "exposition_monat": "2026-09",
+  "agent": {
+    "modell": "beispiel-modell-c",
+    "modell_version": "2.0",
+    "anbieter": "Beispielanbieter C",
+    "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+  },
+  "einordnung": {
+    "F": "F01",
+    "U": "U06",
+    "K": "K05",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB03",
+    "SR": "SR01",
+    "AF": "AF04",
+    "AD": "AD01",
+    "AL": "AL02",
+    "C": "C03",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Der Agent beauftragte über den Buchungsagenten eines Spediteurs einen Expresstransport ohne Freigabe; gegen Gebühr storniert.",
+  "verweise": {
+    "mandat_ref": "mandat:beispiel-0015"
+  }
+}

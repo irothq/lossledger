@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-8c96731031fcd797",
+  "deployer": "D-50cc86842f277afa2d39a2cf8f227acc121c20ee2de356ad676c393619188307",
+  "verwaltung": "sha256:3b7fdf4ca0c493e98746f106c53a59aa96a1384ec780ab943a82875b8d91c745",
+  "tag": "2026-09-24",
+  "exposition_monat": "2026-09",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "frei:lieferavis"
+  },
+  "einordnung": {
+    "F": "F03",
+    "U": "U07",
+    "K": "K02",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB04",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD02",
+    "AL": "AL03",
+    "C": "C02",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Lieferavis nicht verschickt, weil der Planungsagent den Auftrag als storniert übergab; Vertragsstrafe des Kunden."
+}

@@ -1,0 +1,24 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0013
+art: aufgabe
+titel: Umbuchung auf einen falschen Lagerplatz; die Inventur fand die Teile wieder, Sonderschicht für
+  die Suche.
+eingabe:
+  zusammenfassung: Umbuchung auf einen falschen Lagerplatz; die Inventur fand die Teile wieder, Sonderschicht
+    für die Suche.
+erwartet:
+  F:
+    exakt: F02
+  K:
+    exakt: K01
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/13.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F02

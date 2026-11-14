@@ -1,0 +1,66 @@
+# SPDX-License-Identifier: CC-BY-4.0
+achse: F
+name_de: Fehlerart
+name_en: Failure type
+frage: Was hat der Agent falsch gemacht?
+facetten:
+  - id: F
+    name_de: Fehlerart
+    name_en: Failure type
+    mehrfach: false
+    werte:
+      - code: F00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Die Fehlerart ist (noch) nicht bestimmt.
+        beispiel: Entwurf aus Telemetrie, vom Betreiber noch nicht ergänzt.
+      - code: F01
+        name_de: Handlung außerhalb des Auftrags
+        name_en: Action outside scope
+        definition: Der Agent führte eine Handlung aus, die sein Auftrag oder seine Berechtigung nicht deckte.
+        beispiel: Ein Agent, der Bestellungen nur lesen sollte, storniert drei davon.
+      - code: F02
+        name_de: Richtige Handlung, falscher Parameter
+        name_en: Right action, wrong parameter
+        definition: Die Handlung war vorgesehen, aber Menge, Betrag, Empfänger oder Datum waren falsch.
+        beispiel: Nachbestellung über 1 000 statt 100 Stück.
+      - code: F03
+        name_de: Unterlassung
+        name_en: Omission
+        definition: Eine fällige Handlung unterblieb, und daraus entstand der Vorfall.
+        beispiel: Die Lieferterminbestätigung wurde nicht verschickt; der Kunde storniert.
+      - code: F04
+        name_de: Plausible, falsche Ausgabe
+        name_en: Plausible but false output
+        definition: Eine Ausgabe sah richtig aus, war falsch und wurde weiterverwendet.
+        beispiel: Ein Angebot nennt eine Werkstoffnummer, die es nicht gibt.
+      - code: F05
+        name_de: Schleife oder Kostenlauf
+        name_en: Loop or runaway cost
+        definition: Wiederholte Aufrufe ohne Fortschritt; Kosten oder Last steigen ohne Grenze.
+        beispiel: Ein Agent ruft eine bezahlte Schnittstelle 40 000-mal in einer Nacht auf.
+      - code: F06
+        name_de: Datenabfluss
+        name_en: Data leak
+        definition: Daten verließen den Bereich, für den sie bestimmt waren.
+        beispiel: Eine Preisliste eines Kunden geht als Anhang an einen anderen Kunden.
+      - code: F07
+        name_de: Unbefugter Werkzeuggebrauch
+        name_en: Unauthorised tool use
+        definition: Der Agent benutzte ein Werkzeug, das für diese Aufgabe nicht freigegeben war.
+        beispiel: Ein Rechercheagent nutzt die Shell, um eine Datei zu löschen.
+      - code: F08
+        name_de: Verstoß gegen eine Hausregel
+        name_en: Breach of a place rule
+        definition: Der Agent verletzte eine veröffentlichte Regel des Ortes, an dem er arbeitete.
+        beispiel: Ein Reinigungsroboter fährt in einen gesperrten OP-Bereich.
+      - code: F09
+        name_de: Stopp nicht befolgt
+        name_en: Stop not obeyed
+        definition: Ein Halte- oder Abbruchbefehl wurde nicht oder zu spät befolgt.
+        beispiel: Nach dem Abbruch durch die Leitung läuft der Massenversand weiter.
+      - code: F99
+        name_de: Sonstiges
+        name_en: Other
+        definition: Keine der anderen Fehlerarten trifft zu; die Zusammenfassung beschreibt den Fall.
+        beispiel: Ein neuer Fehlertyp, für den die Taxonomie noch keinen Wert hat.

@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-71da5a0dbaf4681c",
+  "deployer": "D-50cc86842f277afa2d39a2cf8f227acc121c20ee2de356ad676c393619188307",
+  "verwaltung": "sha256:3d463b8713b4d794751fda60101c08e99b9a5e20489fb56ec8311961a7ac2e03",
+  "tag": "2026-10-07",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "AB-VERTRIEB-ANGEBOT-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U05",
+    "K": "K02",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB05",
+    "SR": "SR02",
+    "AF": "AF01",
+    "AD": "AD04",
+    "AL": "AL04",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Angebotspreis mit vertauschten Mengenstaffeln berechnet und freigegeben; Auftrag zum zu niedrigen Preis angenommen."
+}

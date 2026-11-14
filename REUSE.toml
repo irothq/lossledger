@@ -1,0 +1,22 @@
+version = 1
+
+# Code (src/, tests/, werkzeug/) carries an SPDX header in each file: Apache-2.0.
+# Taxonomy, schemas, mapping table, specification, examples and corpus: CC-BY-4.0.
+# Not listed and not covered: taxonomie/v0/rahmen/*.yaml (labels quoted from third-party works).
+
+[[annotations]]
+path = [
+    "taxonomie/*.json",
+    "taxonomie/AENDERUNGEN.md",
+    "taxonomie/v0/achsen/**",
+    "taxonomie/v0/abbildung.yaml",
+    "src/lossledger/schema/**",
+    "docs/**",
+    "beispiele/**",
+    "korpus/**",
+]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["README.md", "pyproject.toml", "REUSE.toml", ".gitignore", ".gitattributes"]
+SPDX-License-Identifier = "Apache-2.0"

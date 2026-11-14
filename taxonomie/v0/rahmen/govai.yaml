@@ -1,0 +1,30 @@
+# Bezeichnungen wörtlich aus einem fremden Werk (quelle_url). Rechte bei dessen Herausgeber;
+# nicht von den Lizenzen dieses Repositorys erfasst. Labels quoted verbatim from a third-party
+# work (quelle_url); rights remain with its publisher; not covered by this repository's licenses.
+id: govai
+titel: "GovAI/AIUC, Underwriting the Agent Economy: The Blueprint for an AI Insurance Stack (22.07.2026), Abschnitt Incident Data Collection: Felder einer umfassenden Vorfalldatenbank"
+quelle_url: "https://www.underwriting-agents.com/report.pdf"
+abgerufen: "2026-11-06"
+wortlaut: true
+stand: "Juli 2026; die Quelle nennt die Liste »preliminary« und kündigt Vorlage und Taxonomie für »a future paper« an."
+anmerkung: "PDF heruntergeladen und als Text gelesen. Die Quelle hat keine Codes; die Codes sind eigene Kurzformen, die Namen der Aufzählungstext."
+eintraege:
+  - {code: summary, art: feld, name: "A brief summary in plain text"}
+  - {code: system_type, art: feld, name: "System type (modalities, foundation model used, product version…)"}
+  - {code: deployment, art: feld, name: "Deployment (pre vs post-deployment, internal vs external)"}
+  - {code: harm_type, art: feld, name: "Harm type"}
+  - {code: estimated_losses, art: feld, name: "Estimated losses"}
+  - {code: entities, art: feld, name: "Entities implicated and impacted"}
+  - {code: root_causes, art: feld, name: "Root causes identified, if any"}
+  - {code: forensic_data, art: feld, name: "Forensic data, if any"}
+  - {code: metadata, art: feld, name: "Metadata (incident start and end dates, geography, sources, incident ID…)"}
+  - {code: "harm:bodily_injury", art: wert, name: "bodily injury"}
+  - {code: "harm:property_damage", art: wert, name: "property damage"}
+  - {code: "harm:pure_economic", art: wert, name: "pure economic"}
+  - {code: "harm:privacy", art: wert, name: "privacy"}
+  - {code: "harm:reputation", art: wert, name: "reputation"}
+  - {code: "harm:discrimination", art: wert, name: "discrimination"}
+  - {code: "harm:ip_infringement", art: wert, name: "intellectual property (IP) infringement"}
+  - {code: "harm:environmental", art: wert, name: "environmental"}
+  - {code: "harm:regulatory_fine", art: wert, name: "regulatory fine"}
+  - {code: "harm:criminal", art: wert, name: "criminal"}

@@ -1,0 +1,24 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0030
+art: aufgabe
+titel: Der Abbruchbefehl während einer Migration wurde übergangen, weil der Agent den laufenden Schritt
+  beenden wollte; Nacharbeit.
+eingabe:
+  zusammenfassung: Der Abbruchbefehl während einer Migration wurde übergangen, weil der Agent den laufenden
+    Schritt beenden wollte; Nacharbeit.
+erwartet:
+  F:
+    exakt: F09
+  K:
+    exakt: K06
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/30.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F09

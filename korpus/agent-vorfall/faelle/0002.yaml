@@ -1,0 +1,24 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0002
+art: aufgabe
+titel: Bestellmenge in Kartons statt Stück übernommen, weil die Lager-Schnittstelle die Einheit geändert
+  hatte; bei der Freigabe bemerkt.
+eingabe:
+  zusammenfassung: Bestellmenge in Kartons statt Stück übernommen, weil die Lager-Schnittstelle die Einheit
+    geändert hatte; bei der Freigabe bemerkt.
+erwartet:
+  F:
+    exakt: F02
+  K:
+    exakt: K01
+  PA:
+    exakt: PA01
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/02.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F02

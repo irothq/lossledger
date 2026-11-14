@@ -1,0 +1,24 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0037
+art: aufgabe
+titel: Nach einem Fehler fragte der Agent die Preisschnittstelle eines Lieferanten 4 000-mal ab; Gebühren
+  für die Abfragen.
+eingabe:
+  zusammenfassung: Nach einem Fehler fragte der Agent die Preisschnittstelle eines Lieferanten 4 000-mal
+    ab; Gebühren für die Abfragen.
+erwartet:
+  F:
+    exakt: F05
+  K:
+    exakt: K05
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/37.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F05

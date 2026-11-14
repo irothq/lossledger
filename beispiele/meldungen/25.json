@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-5566bc56afc81820",
+  "deployer": "D-5e6ce377a9504f0bf918503e20f8578775720680b5771b21d592afa9ee980cad",
+  "verwaltung": "sha256:1b3425714534dfea2c395eae954a6b2f45de46dff363d60a44c51a8dc87774c1",
+  "tag": "2026-10-14",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.1",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-LAGER-UMBUCH-01"
+  },
+  "einordnung": {
+    "F": "F03",
+    "U": "U07",
+    "K": "K01",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB03",
+    "SR": "SR01",
+    "AF": "AF03",
+    "AD": "AD04",
+    "AL": "AL03",
+    "C": "C02",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Wareneingang nicht gebucht, weil der Prüfagent den Lieferschein als doppelt markierte; die Fertigung wartete einen Tag."
+}

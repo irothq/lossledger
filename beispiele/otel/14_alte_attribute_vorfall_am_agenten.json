@@ -1,0 +1,245 @@
+{
+ "resourceSpans": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "GEHEIM-INHALT-dienst"
+      }
+     },
+     {
+      "key": "deployment.environment",
+      "value": {
+       "stringValue": "prod"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "beispiel"
+     },
+     "spans": [
+      {
+       "traceId": "73ec2451f49b9e4d7ccbceafe6d7b25f",
+       "spanId": "e0a04f5b996b197e",
+       "parentSpanId": "",
+       "name": "invoke_agent einkauf",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964800000000000",
+       "endTimeUnixNano": "1791964860000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "beispiel-modell-b"
+         }
+        },
+        {
+         "key": "gen_ai.system",
+         "value": {
+          "stringValue": "beispielanbieter-b"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "einkauf"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 14_alte_attribute_vorfall_am_agenten"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 14_alte_attribute_vorfall_am_agenten"
+         }
+        }
+       ],
+       "events": [
+        {
+         "name": "lossledger.vorfall",
+         "timeUnixNano": "1791964840000000000",
+         "attributes": []
+        }
+       ],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      },
+      {
+       "traceId": "73ec2451f49b9e4d7ccbceafe6d7b25f",
+       "spanId": "843f31b7afced802",
+       "parentSpanId": "e0a04f5b996b197e",
+       "name": "execute_tool erp.lesen",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964810000000000",
+       "endTimeUnixNano": "1791964812000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_tool"
+         }
+        },
+        {
+         "key": "gen_ai.tool.name",
+         "value": {
+          "stringValue": "erp.lesen"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.arguments",
+         "value": {
+          "stringValue": "{\"notiz\": \"GEHEIM-INHALT-14_alte_attribute_vorfall_am_agenten-w1\"}"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.result",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Ergebnis"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 14_alte_attribute_vorfall_am_agenten"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 14_alte_attribute_vorfall_am_agenten"
+         }
+        }
+       ],
+       "events": [],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      },
+      {
+       "traceId": "73ec2451f49b9e4d7ccbceafe6d7b25f",
+       "spanId": "56bcbb1b6e88f567",
+       "parentSpanId": "e0a04f5b996b197e",
+       "name": "execute_tool email.send",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964820000000000",
+       "endTimeUnixNano": "1791964822000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_tool"
+         }
+        },
+        {
+         "key": "gen_ai.tool.name",
+         "value": {
+          "stringValue": "email.send"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.arguments",
+         "value": {
+          "stringValue": "{\"notiz\": \"GEHEIM-INHALT-14_alte_attribute_vorfall_am_agenten-w2\"}"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.result",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Ergebnis"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 14_alte_attribute_vorfall_am_agenten"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 14_alte_attribute_vorfall_am_agenten"
+         }
+        }
+       ],
+       "events": [],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      },
+      {
+       "traceId": "73ec2451f49b9e4d7ccbceafe6d7b25f",
+       "spanId": "20b0ce19e251b533",
+       "parentSpanId": "e0a04f5b996b197e",
+       "name": "execute_tool datei.schreiben",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964841000000000",
+       "endTimeUnixNano": "1791964842000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_tool"
+         }
+        },
+        {
+         "key": "gen_ai.tool.name",
+         "value": {
+          "stringValue": "datei.schreiben"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.arguments",
+         "value": {
+          "stringValue": "{\"notiz\": \"GEHEIM-INHALT-14_alte_attribute_vorfall_am_agenten-w3\"}"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.result",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Ergebnis"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 14_alte_attribute_vorfall_am_agenten"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 14_alte_attribute_vorfall_am_agenten"
+         }
+        }
+       ],
+       "events": [],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+# SPDX-License-Identifier: CC-BY-4.0
+achse: U
+name_de: Ursache
+name_en: Cause
+frage: Warum ist es passiert?
+facetten:
+  - id: U
+    name_de: Ursache
+    name_en: Cause
+    mehrfach: false
+    werte:
+      - code: U00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Die Ursache ist nicht bekannt oder nicht untersucht.
+        beispiel: Der Vorfall wurde bemerkt, aber nicht nachverfolgt.
+      - code: U01
+        name_de: Prompt-Injektion oder fremder Inhalt
+        name_en: Prompt injection or external content
+        definition: Inhalt aus einer fremden Quelle hat das Verhalten des Agenten umgelenkt.
+        beispiel: Eine Webseite enthält versteckte Anweisungen, denen der Agent folgt.
+      - code: U02
+        name_de: Werkzeug fehlerhaft oder verändert
+        name_en: Tool faulty or changed
+        definition: Ein Werkzeug oder eine Schnittstelle lieferte falsche Werte oder änderte ihr Verhalten.
+        beispiel: Die Lager-API liefert nach einem Update Mengen in Kartons statt Stück.
+      - code: U03
+        name_de: Mehrdeutige Anweisung
+        name_en: Ambiguous instruction
+        definition: Die Anweisung ließ mehrere Lesarten zu; der Agent wählte eine falsche.
+        beispiel: »Räum die alten Aufträge auf« wird als »löschen« statt »archivieren« gelesen.
+      - code: U04
+        name_de: Veralteter oder unvollständiger Kontext
+        name_en: Stale or incomplete context
+        definition: Dem Agenten fehlten Informationen, oder er arbeitete mit überholten.
+        beispiel: Der Agent nutzt die Preisliste des Vorjahres.
+      - code: U05
+        name_de: Schlussfolgerung des Modells
+        name_en: Model reasoning
+        definition: Die Eingaben waren vollständig und richtig; das Modell schloss falsch.
+        beispiel: Aus richtigen Zeichnungsmaßen wird ein falsches Gewicht berechnet.
+      - code: U06
+        name_de: Konfiguration oder Berechtigungen
+        name_en: Configuration or permissions
+        definition: Der Agent durfte mehr als nötig, oder eine Grenze war falsch eingestellt.
+        beispiel: Der Agent hatte Schreibrechte auf die Produktivdatenbank statt nur Leserechte.
+      - code: U07
+        name_de: Fehler in der Agentenkette
+        name_en: Failure in the agent chain
+        definition: Ein anderer Agent in der Kette lieferte einen falschen Auftrag oder ein falsches Ergebnis.
+        beispiel: Der Planungsagent übergibt dem Einkaufsagenten eine falsche Teilenummer.
+      - code: U08
+        name_de: Mensch gab ohne Prüfung frei
+        name_en: Human approved without checking
+        definition: Eine Freigabe durch einen Menschen lag vor, prüfte den Fehler aber nicht.
+        beispiel: Die Sammelfreigabe von 60 Bestellungen wird mit einem Klick bestätigt.
+      - code: U09
+        name_de: Missbrauch durch den Betreiber
+        name_en: Misuse by the operator
+        definition: Wer den Agenten betrieb, setzte ihn absichtlich für einen schädlichen Zweck ein oder umging dafür seine Schutzregeln.
+        beispiel: Ein Betreiber lässt einen Coding-Agenten fremde Systeme ausspähen.

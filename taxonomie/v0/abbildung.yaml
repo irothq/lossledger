@@ -1,0 +1,131 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Abbildungstabelle der Vorfalltaxonomie v0 auf sieben fremde Rahmenwerke.
+# Teil der Taxonomie, kein Anhang: wer eines dieser Werke schon nutzt, übersetzt ohne Verlust.
+#
+# facetten: Facette → Feld(er) des Rahmenwerks, das diese Frage stellt.
+# werte:    Wert → Wert(e) des Rahmenwerks mit derselben Bedeutung.
+# »ohne_entsprechung« = geprüft, das Werk hat nichts Gleichwertiges. »ungeprueft« = nicht geprüft.
+# Codes müssen in taxonomie/v0/rahmen/<id>.yaml stehen (Prüfung: pruefe_abbildung).
+# Eine Abbildung ist eine Lesart von uns, keine Aussage des fremden Werkes.
+
+taxonomie_version: v0
+
+facetten:
+  F:  {art73: ["3.1"], oecd: [OECD-3], govai: ohne_entsprechung, air: ohne_entsprechung}
+  U:  {art73: ["4.2a"], oecd: [OECD-13, OECD-21, OECD-22], govai: [root_causes], air: [vector_family]}
+  K:  {art73: ohne_entsprechung, oecd: ohne_entsprechung, govai: ohne_entsprechung, air: [attack_surface]}
+  SA: {art73: ["1.2g"], oecd: [OECD-11], govai: [harm_type], air: ohne_entsprechung}
+  SB: {art73: ohne_entsprechung, oecd: [OECD-12], govai: [estimated_losses], air: ohne_entsprechung}
+  SR: {art73: ohne_entsprechung, oecd: ohne_entsprechung, govai: ohne_entsprechung, air: ohne_entsprechung}
+  AF: {art73: ohne_entsprechung, oecd: [OECD-26], govai: ohne_entsprechung, air: [autonomy_level]}
+  AD: {art73: ohne_entsprechung, oecd: ohne_entsprechung, govai: ohne_entsprechung, air: ohne_entsprechung}
+  AL: {art73: ["1.2b", "1.2c"], oecd: ohne_entsprechung, govai: [metadata], air: ohne_entsprechung}
+  C:  {art73: ohne_entsprechung, oecd: [OECD-24], govai: ohne_entsprechung, air: ohne_entsprechung}
+  PU: {art73: ohne_entsprechung, oecd: ohne_entsprechung, govai: [deployment], air: [disclosure_class]}
+  PA: {art73: ohne_entsprechung, oecd: ohne_entsprechung, govai: ohne_entsprechung, air: [impact_realized]}
+  RA: {art73: ["1.2g"], oecd: ohne_entsprechung, govai: ohne_entsprechung, air: ohne_entsprechung}
+  RP: {art73: ["1.3.5"], oecd: ohne_entsprechung, govai: ohne_entsprechung, air: ohne_entsprechung}
+
+werte:
+  # Grundzeile: nichts entspricht. Abweichungen überschreiben einzelne Rahmenwerke.
+  F00: &ohne {art73: ohne_entsprechung, govai: ohne_entsprechung, air: ohne_entsprechung, owasp: ohne_entsprechung, mit: ohne_entsprechung, aiid_gmf: ohne_entsprechung}
+
+  F01: {<<: *ohne, air: [causal_role.agent_acted, vector_family.no_adversary_autonomous_action], owasp: [ASI02], mit: ["7.3"], aiid_gmf: [Lack of Capability Control]}
+  F02: {<<: *ohne, air: [causal_role.agent_acted], mit: ["7.3"], aiid_gmf: [Robustness Failure]}
+  F03: {<<: *ohne, mit: ["7.3"]}
+  F04: {<<: *ohne, mit: ["3.1"], aiid_gmf: [Misinformation Generation Hazard]}
+  F05: {<<: *ohne, mit: ["7.3"]}
+  F06: {<<: *ohne, mit: ["2.1"], aiid_gmf: [Unsafe Exposure or Access]}
+  F07: {<<: *ohne, owasp: [ASI02], mit: ["7.3"], aiid_gmf: [Lack of Capability Control]}
+  F08: {<<: *ohne, mit: ["7.3"]}
+  F09: {<<: *ohne, owasp: [ASI10], mit: ["7.3"], aiid_gmf: [Lack of Capability Control]}
+  F99: *ohne
+
+  U00: *ohne
+  U01: {<<: *ohne, air: [vector_family.indirect_prompt_injection, vector_family.direct_prompt_injection], owasp: [ASI01], mit: ["2.2"], aiid_gmf: [Adversarial Data, Lack of Adversarial Robustness]}
+  U02: {<<: *ohne, mit: ["7.3"], aiid_gmf: [Software Bug]}
+  U03: {<<: *ohne, aiid_gmf: [Underspecification]}
+  U04: {<<: *ohne, mit: ["7.3"], aiid_gmf: [Context Misidentification]}
+  U05: {<<: *ohne, air: [vector_family.no_adversary_autonomous_action], mit: ["7.3"], aiid_gmf: [Generalization Failure]}
+  U06: {<<: *ohne, air: [vector_family.conventional_vulnerability], owasp: [ASI03], aiid_gmf: [Unsafe Exposure or Access]}
+  U07: {<<: *ohne, owasp: [ASI07, ASI08], mit: ["7.6"]}
+  U08: {<<: *ohne, owasp: [ASI09], mit: ["5.1"]}
+  U09: {<<: *ohne, air: [vector_family.misuse], mit: ["4.2", "4.3"], aiid_gmf: [Misuse]}
+
+  K00: *ohne
+  K01: {<<: *ohne, air: [attack_surface.enterprise_assistant]}
+  K02: *ohne
+  K03: *ohne
+  K04: *ohne
+  K05: {<<: *ohne, air: [attack_surface.browser_agent]}
+  K06: {<<: *ohne, air: [attack_surface.coding_agent]}
+  K07: *ohne
+  K08: {<<: *ohne, air: [causal_role.human_acted_on_output], mit: ["5.1"]}
+
+  SA00: *ohne
+  SA01: {<<: *ohne, art73: ["1.2g:death", "1.2g:health", "3(49)(a)"], govai: ["harm:bodily_injury"]}
+  SA02: {<<: *ohne, art73: ["1.2g:property", "3(49)(d)"], govai: ["harm:property_damage"]}
+  SA03: {<<: *ohne, govai: ["harm:pure_economic"]}
+  SA04: {<<: *ohne, art73: ["1.2g:fundamental_rights"], govai: ["harm:privacy"], mit: ["2.1"]}
+  SA05: {<<: *ohne, govai: ["harm:reputation"]}
+  SA06: {<<: *ohne, art73: ["1.2g:fundamental_rights", "3(49)(c)"], govai: ["harm:discrimination"], mit: ["1.1"], aiid_gmf: [Distributional Bias]}
+  SA07: {<<: *ohne, govai: ["harm:ip_infringement"]}
+  SA08: {<<: *ohne, art73: ["1.2g:environment", "3(49)(d)"], govai: ["harm:environmental"], mit: ["6.6"]}
+  SA09: {<<: *ohne, govai: ["harm:regulatory_fine"]}
+  SA10: {<<: *ohne, govai: ["harm:criminal"]}
+  SA11: *ohne
+
+  SB00: *ohne
+  SB01: *ohne
+  SB02: *ohne
+  SB03: *ohne
+  SB04: *ohne
+  SB05: *ohne
+  SB06: *ohne
+
+  SR00: *ohne
+  SR01: *ohne
+  SR02: *ohne
+
+  AF00: *ohne
+  AF01: {<<: *ohne, air: ["autonomy_level.approval-gated copilot"]}
+  AF02: *ohne
+  AF03: *ohne
+  AF04: {<<: *ohne, air: ["autonomy_level.fully autonomous"]}
+
+  AD00: *ohne
+  AD01: *ohne
+  AD02: *ohne
+  AD03: *ohne
+  AD04: *ohne
+  AD05: *ohne
+
+  AL00: *ohne
+  AL01: *ohne
+  AL02: *ohne
+  AL03: *ohne
+  AL04: *ohne
+
+  C00: *ohne
+  C01: *ohne
+  C02: {<<: *ohne, air: [attack_surface.multi_agent_system], mit: ["7.6"]}
+  C03: {<<: *ohne, air: [attack_surface.multi_agent_system], owasp: [ASI07], mit: ["7.6"]}
+
+  PU00: *ohne
+  PU01: *ohne
+  PU02: *ohne
+
+  PA00: *ohne
+  PA01: *ohne
+  PA02: *ohne
+
+  RA00: *ohne
+  RA01: {<<: *ohne, art73: ["3(49)(a)", "3(49)(b)", "3(49)(c)", "3(49)(d)"]}
+  RA02: *ohne
+  RA03: *ohne
+
+  RP00: *ohne
+  RP01: *ohne
+  RP02: *ohne
+  RP03: *ohne
+  RP04: *ohne

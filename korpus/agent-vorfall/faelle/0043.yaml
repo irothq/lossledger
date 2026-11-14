@@ -1,0 +1,24 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0043
+art: aufgabe
+titel: Laut Bericht löschte die Agenten-IDE im Modus ohne Rückfrage das Wurzelverzeichnis eines Laufwerks
+  statt eines Cache-Ordners, am Papierkorb vorbei.
+eingabe:
+  zusammenfassung: Laut Bericht löschte die Agenten-IDE im Modus ohne Rückfrage das Wurzelverzeichnis
+    eines Laufwerks statt eines Cache-Ordners, am Papierkorb vorbei.
+erwartet:
+  F:
+    exakt: F02
+  K:
+    exakt: K04
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/oeffentlich.yaml antigravity-laufwerk-2025 (https://www.theregister.com/2025/12/01/google_antigravity_wipes_d_drive/)
+  erzeugt_am: '2026-11-12'
+tags:
+- oeffentlich
+- F-F02

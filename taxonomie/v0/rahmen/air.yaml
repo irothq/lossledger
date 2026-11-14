@@ -1,0 +1,42 @@
+# Bezeichnungen wörtlich aus einem fremden Werk (quelle_url). Rechte bei dessen Herausgeber;
+# nicht von den Lizenzen dieses Repositorys erfasst. Labels quoted verbatim from a third-party
+# work (quelle_url); rights remain with its publisher; not covered by this repository's licenses.
+id: air
+titel: "Agent Incident Registry (AIR), arXiv 2609.11030 (Enkrypt AI, September 2026): Etiketten"
+quelle_url: "https://arxiv.org/html/2609.11030"
+abgerufen: "2026-11-06"
+wortlaut: true
+stand: "v2, 11.09.2026"
+anmerkung: "Wörtlich als Token: causal role (agent_acted …), disclosure class, attack_surface, impact_realized (nur ja/nein, keine Ausgangsskala). Nur als Prosa genannt: autonomy level und vector family. Die Präfixe vor dem Punkt sind eigene Gruppierung. guardrail_kind-Werte stehen nicht im Text."
+eintraege:
+  - {code: causal_role, art: feld, name: "causal role"}
+  - {code: disclosure_class, art: feld, name: "disclosure class"}
+  - {code: vector_family, art: feld, name: "vector family (mechanism)"}
+  - {code: attack_surface, art: feld, name: "attack_surface"}
+  - {code: autonomy_level, art: feld, name: "autonomy level"}
+  - {code: impact_realized, art: feld, name: "impact_realized"}
+  - {code: "causal_role.agent_acted", art: wert, name: "agent_acted"}
+  - {code: "causal_role.ai_as_target", art: wert, name: "ai_as_target"}
+  - {code: "causal_role.human_acted_on_output", art: wert, name: "human_acted_on_output"}
+  - {code: "causal_role.elicitation_only", art: wert, name: "elicitation_only"}
+  - {code: "autonomy_level.assistant", art: wert, name: "assistant"}
+  - {code: "autonomy_level.approval-gated copilot", art: wert, name: "approval-gated copilot"}
+  - {code: "autonomy_level.semi-autonomous", art: wert, name: "semi-autonomous"}
+  - {code: "autonomy_level.fully autonomous", art: wert, name: "fully autonomous"}
+  - {code: "attack_surface.enterprise_assistant", art: wert, name: "enterprise_assistant"}
+  - {code: "attack_surface.coding_agent", art: wert, name: "coding_agent"}
+  - {code: "attack_surface.browser_agent", art: wert, name: "browser_agent"}
+  - {code: "attack_surface.computer_use_agent", art: wert, name: "computer_use_agent"}
+  - {code: "attack_surface.mcp_server", art: wert, name: "mcp_server"}
+  - {code: "attack_surface.agent_framework", art: wert, name: "agent_framework"}
+  - {code: "attack_surface.skill_plugin", art: wert, name: "skill_plugin"}
+  - {code: "attack_surface.multi_agent_system", art: wert, name: "multi_agent_system"}
+  - {code: "attack_surface.memory_store", art: wert, name: "memory_store"}
+  - {code: "attack_surface.autonomous_ops", art: wert, name: "autonomous_ops"}
+  - {code: "vector_family.indirect_prompt_injection", art: wert, name: "indirect prompt injection"}
+  - {code: "vector_family.direct_prompt_injection", art: wert, name: "direct prompt injection"}
+  - {code: "vector_family.malicious_component", art: wert, name: "malicious component"}
+  - {code: "vector_family.conventional_vulnerability", art: wert, name: "conventional vulnerability"}
+  - {code: "vector_family.misuse", art: wert, name: "misuse"}
+  - {code: "vector_family.physical_environment", art: wert, name: "physical environment"}
+  - {code: "vector_family.no_adversary_autonomous_action", art: wert, name: "no-adversary autonomous action"}

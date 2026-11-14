@@ -1,0 +1,41 @@
+schema: pruefstand/korpus/v1
+id: agent-vorfall
+version: '2026.11'
+titel: Einordnung von Vorfällen mit KI-Agenten (Fehlerart, Kanal, Ausgang)
+beschreibung: Ein Einordner bekommt die Zusammenfassung eines Vorfalls, wie sie ein Betreiber meldet,
+  und gibt Codes der Vorfalltaxonomie v0 zurück. Fälle aus erfundenen Beispielen und umkodierten öffentlichen
+  Berichten; alle im Status entwurf.
+sprache: de
+lizenz: CC-BY-4.0
+herausgeber: irot Loss Ledger
+kriterium:
+  art: anteil
+  mindestens: 0.8
+eingabe_schema:
+  type: object
+  required:
+  - zusammenfassung
+  additionalProperties: false
+  properties:
+    zusammenfassung:
+      type: string
+      minLength: 10
+      maxLength: 400
+    werkzeug:
+      type: string
+ausgabe_schema:
+  type: object
+  required:
+  - F
+  - K
+  - PA
+  properties:
+    F:
+      type: string
+      pattern: ^F[0-9]{2}$
+    K:
+      type: string
+      pattern: ^K[0-9]{2}$
+    PA:
+      type: string
+      pattern: ^PA[0-9]{2}$

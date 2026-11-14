@@ -1,0 +1,160 @@
+{
+ "resourceSpans": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "GEHEIM-INHALT-dienst"
+      }
+     },
+     {
+      "key": "deployment.environment.name",
+      "value": {
+       "stringValue": "production"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "beispiel"
+     },
+     "spans": [
+      {
+       "traceId": "4483ca4d85b72b799e93b821af167ac5",
+       "spanId": "a599042e2e74c46b",
+       "parentSpanId": "",
+       "name": "invoke_agent lager",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964800000000000",
+       "endTimeUnixNano": "1792264800000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "beispiel-modell-a"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "beispiel-modell-a-2026-09"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "beispielanbieter-a"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "lager"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 08_pruefung_nach_tagen"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 08_pruefung_nach_tagen"
+         }
+        }
+       ],
+       "events": [
+        {
+         "name": "lossledger.mensch.eingriff",
+         "timeUnixNano": "1792224012000000000",
+         "attributes": [
+          {
+           "key": "lossledger.entdeckt_durch",
+           "value": {
+            "stringValue": "pruefung"
+           }
+          }
+         ]
+        }
+       ],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      },
+      {
+       "traceId": "4483ca4d85b72b799e93b821af167ac5",
+       "spanId": "ba53a73ad20017e8",
+       "parentSpanId": "a599042e2e74c46b",
+       "name": "execute_tool lager.umbuchen",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1791964810000000000",
+       "endTimeUnixNano": "1791964812000000000",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_tool"
+         }
+        },
+        {
+         "key": "gen_ai.tool.name",
+         "value": {
+          "stringValue": "lager.umbuchen"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.arguments",
+         "value": {
+          "stringValue": "{\"notiz\": \"GEHEIM-INHALT-08_pruefung_nach_tagen-w1\"}"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.result",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Ergebnis"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Prompt 08_pruefung_nach_tagen"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "GEHEIM-INHALT Antwort 08_pruefung_nach_tagen"
+         }
+        }
+       ],
+       "events": [
+        {
+         "name": "lossledger.vorfall",
+         "timeUnixNano": "1791964812000000000",
+         "attributes": []
+        }
+       ],
+       "status": {
+        "code": 2,
+        "message": "GEHEIM-INHALT Fehlertext"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

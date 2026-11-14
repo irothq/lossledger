@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lossledger.invalid/taxonomie/v0/abbildung.schema.json",
+  "title": "Abbildungstabelle der Taxonomie auf fremde Rahmenwerke",
+  "description": "facetten: Facette -> Rahmen -> Feldcodes. werte: Wert -> Rahmen -> Wertcodes. Statt einer Liste: 'ohne_entsprechung' (geprüft, es gibt keine) oder 'ungeprueft'.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["taxonomie_version", "facetten", "werte"],
+  "properties": {
+    "taxonomie_version": {"type": "string"},
+    "facetten": {"$ref": "#/$defs/tabelle"},
+    "werte": {"$ref": "#/$defs/tabelle"}
+  },
+  "$defs": {
+    "zelle": {
+      "oneOf": [
+        {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        {"enum": ["ohne_entsprechung", "ungeprueft"]}
+      ]
+    },
+    "tabelle": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {"$ref": "#/$defs/zelle"}
+      }
+    }
+  }
+}

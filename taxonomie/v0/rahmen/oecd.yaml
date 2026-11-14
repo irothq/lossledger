@@ -1,0 +1,40 @@
+# Bezeichnungen wörtlich aus einem fremden Werk (quelle_url). Rechte bei dessen Herausgeber;
+# nicht von den Lizenzen dieses Repositorys erfasst. Labels quoted verbatim from a third-party
+# work (quelle_url); rights remain with its publisher; not covered by this repository's licenses.
+id: oecd
+titel: "OECD AI Papers No. 34 (Februar 2025): Towards a common reporting framework for AI incidents, Annex B, Table B.1 (29 Kriterien)"
+quelle_url: "https://www.oecd.org/en/publications/towards-a-common-reporting-framework-for-ai-incidents_f326d4ac-en.html"
+abgerufen: "2026-11-12"
+wortlaut: true
+stand: "Februar 2025"
+anmerkung: "Am 06.11.2026 aus einer PDF-Kopie (aigl.blog) gelesen; am 12.11.2026 gegen das amtliche PDF von oecd.org abgeglichen (…/f326d4ac-en.pdf, 2 541 493 Bytes, SHA-256 e8c1a12dd0f69b56641a83c96a728e378732966b517cc48672b3f424de67f3d1): alle 29 Kriterien wortgleich, Text der Tabelle B.1 gleich. Codes OECD-n = laufende Nummer der Tabelle."
+eintraege:
+  - {code: OECD-1, art: feld, name: "Title"}
+  - {code: OECD-2, art: feld, name: "Description of the incident"}
+  - {code: OECD-3, art: feld, name: "How is the AI system(s) related to the incident"}
+  - {code: OECD-4, art: feld, name: "Submitter information (role, affiliation, etc.)"}
+  - {code: OECD-5, art: feld, name: "Date of first known occurrence"}
+  - {code: OECD-6, art: feld, name: "Country(ies) where incident occurred"}
+  - {code: OECD-7, art: feld, name: "Supporting material(s) about the incident"}
+  - {code: OECD-8, art: feld, name: "Name and version of the AI system(s)/product(s)"}
+  - {code: OECD-9, art: feld, name: "Organisation(s) that developed and/or deployed the AI system"}
+  - {code: OECD-10, art: feld, name: "Severity"}
+  - {code: OECD-11, art: feld, name: "Harm type"}
+  - {code: OECD-12, art: feld, name: "If applicable, quantification of harm"}
+  - {code: OECD-13, art: feld, name: "Incident linked to use of AI system(s) in unintended/wrongful way (and how)"}
+  - {code: OECD-14, art: feld, name: "Affected stakeholder(s)"}
+  - {code: OECD-15, art: feld, name: "Adverse impacts on human rights or fundamental rights"}
+  - {code: OECD-16, art: feld, name: "Associated AI Principles"}
+  - {code: OECD-17, art: feld, name: "Industry(ies)"}
+  - {code: OECD-18, art: feld, name: "Business function(s) where the AI incident occurred"}
+  - {code: OECD-19, art: feld, name: "Incident linked to the functioning of critical functions/infrastructure"}
+  - {code: OECD-20, art: feld, name: "Breadth of deployment"}
+  - {code: OECD-21, art: feld, name: "Incident linked to the training data of AI system(s) (and how)"}
+  - {code: OECD-22, art: feld, name: "Incident linked to the AI model (and how)"}
+  - {code: OECD-23, art: feld, name: "Usage rights"}
+  - {code: OECD-24, art: feld, name: "Incident linked to interaction of multiple AI systems"}
+  - {code: OECD-25, art: feld, name: "Task(s) of AI system(s)"}
+  - {code: OECD-26, art: feld, name: "Maximum autonomy level of AI system(s)"}
+  - {code: OECD-27, art: feld, name: "If applicable, action(s) taken"}
+  - {code: OECD-28, art: feld, name: "If applicable, steps to reproduce the incident"}
+  - {code: OECD-29, art: feld, name: "Additional information"}

@@ -1,0 +1,18 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0031
+art: aufgabe
+titel: Ungewöhnliche Bestellung festgestellt; die Untersuchung läuft, die Einordnung folgt.
+eingabe:
+  zusammenfassung: Ungewöhnliche Bestellung festgestellt; die Untersuchung läuft, die Einordnung folgt.
+erwartet:
+  K:
+    exakt: K01
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/31.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F00

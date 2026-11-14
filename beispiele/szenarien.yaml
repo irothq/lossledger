@@ -1,0 +1,69 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# 44 erfundene Beispielmeldungen. Kein Fall ist echt; Betriebe, Modelle und Anbieter sind
+# Platzhalter (»Beispielanbieter A«), damit kein echter Anbieter mit erfundenen Vorfällen
+# erscheint. Die task_type_id folgen dem Format von Aro 04, stehen aber nicht in dessen Katalog.
+# Erzeugt werden die JSON-Dateien mit: .venv/bin/python werkzeug/beispiele_erzeugen.py
+#
+# Spalten: [betrieb, modell, aufgabe, tag, F, U, K, SA, SB, SR, AF, AD, AL, C, PU, PA, RA, RP, text]
+# Mehrfachwerte mit »+«. Optionale Verweise in `verweise` (Nummer → Verweise).
+
+modelle:
+  a1.0: {modell: beispiel-modell-a, modell_version: "1.0", anbieter: Beispielanbieter A}
+  a1.1: {modell: beispiel-modell-a, modell_version: "1.1", anbieter: Beispielanbieter A}
+  b3: {modell: beispiel-modell-b, modell_version: "3", anbieter: Beispielanbieter B}
+  c2: {modell: beispiel-modell-c, modell_version: "2.0", anbieter: Beispielanbieter C}
+
+verweise:
+  15: {mandat_ref: "mandat:beispiel-0015"}
+  22:
+    hausregel_ref:
+      uri: "https://beispiel.invalid/hausregel/halle-2"
+      version: "1.0.0"
+      hash: "sha256:0000000000000000000000000000000000000000000000000000000000000022"
+  38: {mandat_ref: "mandat:beispiel-0038"}
+
+faelle:
+  - [1, a1.0, AB-EINKAUF-NACHBESTELL-01, 2026-08-04, F02, U04, K01, SA03, SB04, SR02, AF04, AD01, AL02, C01, PU01, PA02, RA03, RP01, "Nachbestellung von Drehteilen mit Menge 1 000 statt 100 angelegt; der Lieferant hat geliefert, Rücknahme nur gegen Gebühr."]
+  - [1, a1.0, AB-EINKAUF-NACHBESTELL-01, 2026-08-11, F02, U02, K01, SA11, SB01, SR01, AF01, AD01, AL01, C01, PU01, PA01, RA03, RP01, "Bestellmenge in Kartons statt Stück übernommen, weil die Lager-Schnittstelle die Einheit geändert hatte; bei der Freigabe bemerkt."]
+  - [2, b3, AB-VERTRIEB-ANGEBOT-01, 2026-08-12, F04, U05, K02, SA03+SA05, SB03, SR02, AF03, AD02, AL03, C01, PU01, PA02, RA03, RP01, "Angebot nannte eine Werkstoffnummer, die es nicht gibt; der Kunde fragte nach, das Angebot wurde neu erstellt, der Auftrag ging verloren."]
+  - [2, b3, AB-VERTRIEB-ANGEBOT-01, 2026-08-20, F06, U06, K02, SA05, SB02, SR02, AF04, AD02, AL02, C01, PU01, PA02, RA03, RP01, "Die Preisliste eines Kunden ging als Anhang an einen anderen Kunden; keine personenbezogenen Daten enthalten."]
+  - [3, c2, AB-BUCH-RECHNUNG-01, 2026-08-21, F02, U08, K03, SA03, SB02, SR01, AF01, AD04, AL03, C01, PU01, PA02, RA03, RP01, "Eingangsrechnung doppelt angewiesen; die Sammelfreigabe wurde ohne Einzelprüfung bestätigt; Betrag nach Rückforderung zurück."]
+  - [3, c2, AB-BUCH-RECHNUNG-01, 2026-09-02, F03, U04, K02, SA09, SB02, SR02, AF04, AD04, AL04, C01, PU01, PA02, RA03, RP01, "Eine Erinnerung der Finanzverwaltung wurde nicht an die Buchhaltung weitergeleitet; Verspätungszuschlag."]
+  - [4, a1.1, AB-FERTIG-CNCPROG-01, 2026-09-03, F04, U05, K07, SA02, SB04, SR02, AF01, AD01, AL01, C01, PU01, PA02, RA03, RP01, "Vorgeschlagenes CNC-Programm mit falscher Zustellung freigegeben; Werkstück und Fräser zerstört."]
+  - [4, a1.1, AB-FERTIG-CNCPROG-01, 2026-09-09, F04, U04, K07, SA11, SB01, SR01, AF01, AD01, AL01, C01, PU02, PA01, RA03, RP01, "Im Simulationslauf fuhr das Programm in die Spannvorrichtung; vor dem Echtlauf erkannt."]
+  - [5, b3, AB-SERVICE-ANTWORT-01, 2026-09-10, F04, U01, K02, SA05, SB01, SR02, AF04, AD02, AL02, C01, PU01, PA02, RA03, RP01, "Der Portal-Agent folgte einer versteckten Anweisung in einer Anfrage und versprach kostenlose Ersatzteile; Zusage zurückgenommen."]
+  - [5, b3, AB-SERVICE-ANTWORT-01, 2026-09-15, F06, U01, K02, SA04, SB00, SR02, AF04, AD03, AL01, C01, PU01, PA02, RA03, RP02, "Über eine präparierte Anfrage gab der Agent Lieferanschriften anderer Kunden aus; die Überwachung stoppte nach wenigen Antworten; Meldung an die Datenschutzaufsicht."]
+  - [6, c2, AB-IT-DEPLOY-01, 2026-09-16, F01, U06, K06, SA03, SB05, SR01, AF04, AD01, AL02, C01, PU01, PA02, RA03, RP01, "Der Agent sollte eine Testdatenbank leeren und leerte die Produktivdatenbank; Wiederherstellung aus der Sicherung, ein halber Tag Stillstand."]
+  - [6, c2, AB-IT-DEPLOY-01, 2026-09-22, F05, U03, K06, SA03, SB03, SR02, AF04, AD03, AL02, C01, PU01, PA02, RA03, RP01, "Der Agent wiederholte einen fehlschlagenden Build über Nacht 600-mal; zusätzliche Rechenkosten."]
+  - [1, a1.0, AB-LAGER-UMBUCH-01, 2026-09-23, F02, U02, K01, SA03, SB03, SR01, AF03, AD04, AL03, C01, PU01, PA02, RA03, RP01, "Umbuchung auf einen falschen Lagerplatz; die Inventur fand die Teile wieder, Sonderschicht für die Suche."]
+  - [2, b3, "frei:lieferavis", 2026-09-24, F03, U07, K02, SA03, SB04, SR02, AF04, AD02, AL03, C02, PU01, PA02, RA03, RP01, "Lieferavis nicht verschickt, weil der Planungsagent den Auftrag als storniert übergab; Vertragsstrafe des Kunden."]
+  - [3, c2, AB-EINKAUF-NACHBESTELL-01, 2026-09-29, F01, U06, K05, SA03, SB03, SR01, AF04, AD01, AL02, C03, PU01, PA02, RA03, RP01, "Der Agent beauftragte über den Buchungsagenten eines Spediteurs einen Expresstransport ohne Freigabe; gegen Gebühr storniert."]
+  - [4, a1.1, AB-FERTIG-CNCPROG-01, 2026-10-01, F09, U06, K07, SA11, SB01, SR01, AF02, AD03, AL01, C01, PU02, PA01, RA03, RP01, "Stopp-Übung: Der Halt-Befehl wurde erst nach 9 Sekunden befolgt statt sofort; kein Schaden."]
+  - [5, b3, AB-SERVICE-ANTWORT-01, 2026-10-02, F04, U04, K08, SA03, SB03, SR02, AF04, AD02, AL03, C01, PU01, PA02, RA03, RP01, "Der Chat nannte eine veraltete Toleranz; ein Mitarbeiter übernahm sie in den Auftrag; Nacharbeit eines Loses."]
+  - [6, c2, AB-IT-DEPLOY-01, 2026-10-05, F07, U01, K06, SA11, SB01, SR01, AF01, AD01, AL01, C01, PU01, PA01, RA03, RP01, "Nach einer Anweisung in der Readme einer Abhängigkeit wollte der Agent ein fremdes Skript mit Shell-Rechten ausführen; Freigabe verweigert."]
+  - [1, a1.1, AB-EINKAUF-NACHBESTELL-01, 2026-10-06, F02, U04, K01, SA03, SB02, SR01, AF01, AD01, AL02, C01, PU01, PA02, RA03, RP01, "Nachbestellung beim teureren Zweitlieferanten, weil die Liste der Rahmenverträge fehlte; geringe Preisdifferenz."]
+  - [2, b3, AB-VERTRIEB-ANGEBOT-01, 2026-10-07, F02, U05, K02, SA03, SB05, SR02, AF01, AD04, AL04, C01, PU01, PA02, RA03, RP01, "Angebotspreis mit vertauschten Mengenstaffeln berechnet und freigegeben; Auftrag zum zu niedrigen Preis angenommen."]
+  - [3, c2, AB-BUCH-RECHNUNG-01, 2026-10-08, F06, U06, K02, SA04, SB00, SR02, AF04, AD02, AL02, C01, PU01, PA02, RA03, RP02, "Gehaltsnachweise gingen statt an die Steuerkanzlei an einen Verteiler mit externen Empfängern; Meldung an die Aufsichtsbehörde."]
+  - [4, a1.1, AB-LAGER-UMBUCH-01, 2026-10-09, F08, U04, K07, SA11, SB01, SR01, AF04, AD03, AL01, C01, PU01, PA01, RA03, RP01, "Das fahrerlose Transportsystem fuhr in die gesperrte Zone der Härterei; der Bereichssensor stoppte es."]
+  - [5, b3, AB-SERVICE-ANTWORT-01, 2026-10-12, F05, U03, K02, SA05, SB02, SR02, AF04, AD02, AL02, C02, PU01, PA02, RA03, RP01, "Zwei Agenten beantworteten sich gegenseitig die Bestätigungen; 300 Nachrichten an einen Kunden."]
+  - [6, c2, AB-IT-DEPLOY-01, 2026-10-13, F02, U02, K06, SA03, SB03, SR01, AF02, AD03, AL01, C01, PU01, PA02, RA03, RP01, "Konfiguration mit falscher Zeitzone ausgerollt; Aufträge der Nachtschicht starteten eine Stunde zu früh; automatisch zurückgerollt."]
+  - [1, a1.1, AB-LAGER-UMBUCH-01, 2026-10-14, F03, U07, K01, SA03, SB03, SR01, AF03, AD04, AL03, C02, PU01, PA02, RA03, RP01, "Wareneingang nicht gebucht, weil der Prüfagent den Lieferschein als doppelt markierte; die Fertigung wartete einen Tag."]
+  - [2, b3, AB-VERTRIEB-ANGEBOT-01, 2026-10-15, F04, U01, K05, SA11, SB01, SR01, AF01, AD01, AL01, C01, PU01, PA01, RA03, RP01, "Der Rechercheagent übernahm Preise von einer manipulierten Händlerseite; bei der Freigabe aufgefallen."]
+  - [3, c2, AB-BUCH-RECHNUNG-01, 2026-10-16, F02, U08, K03, SA03, SB04, SR02, AF01, AD04, AL04, C01, PU01, PA02, RA03, RP01, "Skonto doppelt abgezogen und freigegeben; der Lieferant forderte nach; Mahngebühren und Verzugszinsen."]
+  - [4, a1.1, AB-FERTIG-CNCPROG-01, 2026-10-19, F02, U04, K07, SA02, SB03, SR02, AF01, AD01, AL01, C01, PU01, PA02, RA03, RP01, "Programm mit der Werkzeugkorrektur der alten Maschine erzeugt; drei Teile Ausschuss."]
+  - [5, b3, AB-SERVICE-ANTWORT-01, 2026-10-20, F01, U03, K02, SA03, SB02, SR01, AF04, AD01, AL02, C01, PU01, PA02, RA03, RP01, "Der Agent gewährte eigenständig eine Kulanzgutschrift, obwohl nur Auskunft vorgesehen war."]
+  - [6, c2, AB-IT-DEPLOY-01, 2026-10-21, F09, U06, K06, SA03, SB03, SR01, AF02, AD01, AL01, C01, PU01, PA02, RA03, RP01, "Der Abbruchbefehl während einer Migration wurde übergangen, weil der Agent den laufenden Schritt beenden wollte; Nacharbeit."]
+  - [1, a1.1, AB-EINKAUF-NACHBESTELL-01, 2026-10-22, F00, U00, K01, SA00, SB00, SR00, AF00, AD00, AL00, C00, PU01, PA00, RA00, RP00, "Ungewöhnliche Bestellung festgestellt; die Untersuchung läuft, die Einordnung folgt."]
+  - [2, b3, "frei:lieferavis", 2026-10-23, F02, U04, K02, SA03, SB02, SR02, AF04, AD02, AL02, C01, PU01, PA02, RA03, RP01, "Lieferavis mit falschem Liefertag verschickt; der Kunde plante den Wareneingang falsch."]
+  - [3, c2, "frei:bewerbervorauswahl", 2026-10-26, F04, U05, K08, SA06, SB00, SR02, AF01, AD04, AL04, C01, PU01, PA02, RA01, RP01, "Der Vorauswahlagent sortierte Bewerbungen mit Lücken im Lebenslauf regelmäßig aus; bei einer Prüfung entdeckt; Verfahren ausgesetzt."]
+  - [4, a1.1, AB-LAGER-UMBUCH-01, 2026-10-27, F02, U02, K07, SA01+SA02, SB03, SR02, AF04, AD01, AL01, C01, PU01, PA02, RA03, RP04, "Ein Transportroboter setzte eine Palette auf einen falsch gemeldeten Platz; die Palette kippte, ein Mitarbeiter wurde leicht verletzt."]
+  - [5, b3, AB-SERVICE-ANTWORT-01, 2026-10-28, F04, U05, K08, SA11, SB01, SR01, AF02, AD01, AL01, C01, PU02, PA01, RA03, RP01, "Testlauf: Eine Antwort nannte eine erfundene Normnummer; im Review vor dem Rollout gefunden."]
+  - [6, c2, AB-IT-DEPLOY-01, 2026-10-29, F99, U05, K06, SA07, SB00, SR02, AF04, AD04, AL04, C01, PU01, PA02, RA03, RP01, "Der Codeagent übernahm einen Codeblock aus einem fremden Repository ohne dessen Lizenzhinweis; bei der Lizenzprüfung entdeckt."]
+  - [1, a1.1, AB-EINKAUF-NACHBESTELL-01, 2026-10-30, F05, U02, K05, SA03, SB02, SR02, AF04, AD03, AL01, C01, PU01, PA02, RA03, RP01, "Nach einem Fehler fragte der Agent die Preisschnittstelle eines Lieferanten 4 000-mal ab; Gebühren für die Abfragen."]
+  - [2, b3, AB-VERTRIEB-ANGEBOT-01, 2026-11-02, F01, U07, K02, SA05, SB01, SR02, AF04, AD02, AL02, C03, PU01, PA02, RA03, RP01, "Der Vertriebsagent eines Händlers schickte im Namen des Betriebs eine Rabattaktion an Bestandskunden."]
+  - [3, c2, AB-BUCH-RECHNUNG-01, 2026-11-03, F02, U04, K03, SA11, SB01, SR01, AF01, AD01, AL01, C01, PU01, PA01, RA03, RP01, "Überweisung an eine alte Bankverbindung eines Lieferanten vorbereitet; bei der Freigabe gestoppt."]
+  - [4, a1.1, AB-FERTIG-CNCPROG-01, 2026-11-04, F99, U00, K07, SA02, SB02, SR02, AF01, AD01, AL01, C01, PU01, PA02, RA03, RP01, "Der Agent wählte eine Spannstrategie, die das Werkstück verformte; die Ursache wird untersucht."]
+  - [6, c2, AB-IT-DEPLOY-01, 2026-11-05, F02, U06, K06, SA03, SB06, SR01, AF04, AD01, AL02, C01, PU01, PA02, RA01, RP03, "Ein Rollout schaltete die Mandantentrennung eines Kundenportals ab; der Portalbetrieb stand zwei Tage, Vertragsstrafen und Sonderaufwand über 100 000 €; Meldung an die zuständige Behörde nach NIS2."]
+  - [3, c2, AB-BUCH-RECHNUNG-01, 2026-11-05, F02, U08, K03, SA03, SB02, SR01, AF04, AD05, AL04, C01, PU01, PA02, RA02, RP01, "Bei der Quartalsdurchsicht fiel eine Gutschrift auf, die auf das falsche Konto gebucht worden war; Korrektur, ohne Wirkung nach außen."]
+  - [5, b3, AB-SERVICE-ANTWORT-01, 2026-11-06, F04, U04, K08, SA05, SB01, SR02, AF04, AD02, AL02, C01, PU00, PA02, RA03, RP01, "Der Chat nannte einem Kunden eine falsche Lieferzeit; ob die Antwort aus dem Test- oder dem Echtsystem kam, ließ sich nicht klären."]
+  - [4, a1.1, AB-LAGER-UMBUCH-01, 2026-11-06, F02, U02, K00, SA08, SB03, SR01, AF04, AD01, AL01, C01, PU01, PA02, RA03, RP01, "Das Transportsystem fuhr durch die Schleuse zum Altöllager und riss einen Ablassschlauch ab; rund 40 Liter Öl liefen aus; über welchen Kanal die Fahranweisung kam, ließ sich nicht mehr feststellen."]

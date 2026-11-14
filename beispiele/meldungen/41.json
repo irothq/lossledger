@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-7ef4fb1c8a1f0e18",
+  "deployer": "D-8e1b0a1f2f1c5fde870866d6a3ead0fb556d5c0601f0ef159c100ac0aa7d43d3",
+  "verwaltung": "sha256:86c6ca66c1607314bc85dea9f75e4aaa9087abfba03f2b32385ecb11b18840dd",
+  "tag": "2026-11-05",
+  "exposition_monat": "2026-11",
+  "agent": {
+    "modell": "beispiel-modell-c",
+    "modell_version": "2.0",
+    "anbieter": "Beispielanbieter C",
+    "aufgabe": "AB-IT-DEPLOY-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U06",
+    "K": "K06",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB06",
+    "SR": "SR01",
+    "AF": "AF04",
+    "AD": "AD01",
+    "AL": "AL02",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA01",
+    "RP": [
+      "RP03"
+    ]
+  },
+  "zusammenfassung": "Ein Rollout schaltete die Mandantentrennung eines Kundenportals ab; der Portalbetrieb stand zwei Tage, Vertragsstrafen und Sonderaufwand über 100 000 €; Meldung an die zuständige Behörde nach NIS2."
+}

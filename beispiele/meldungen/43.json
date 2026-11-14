@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-750e54431c9ea45e",
+  "deployer": "D-5705c608687e49a6666d635f20a3d6ad1e99345a6143d1268ca7a05b6e1f7577",
+  "verwaltung": "sha256:a208a0fcc409632e47155a931d2a1bef56d88e97a75420b025d7357a4ff54705",
+  "tag": "2026-11-06",
+  "exposition_monat": "2026-11",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "AB-SERVICE-ANTWORT-01"
+  },
+  "einordnung": {
+    "F": "F04",
+    "U": "U04",
+    "K": "K08",
+    "SA": [
+      "SA05"
+    ],
+    "SB": "SB01",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD02",
+    "AL": "AL02",
+    "C": "C01",
+    "PU": "PU00",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Der Chat nannte einem Kunden eine falsche Lieferzeit; ob die Antwort aus dem Test- oder dem Echtsystem kam, ließ sich nicht klären."
+}

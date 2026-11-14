@@ -1,0 +1,22 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0053
+art: aufgabe
+titel: Das Transportsystem fuhr durch die Schleuse zum Altöllager und riss einen Ablassschlauch ab; rund
+  40 Liter Öl liefen aus; über welchen Kanal die Fahranweisung kam, ließ sich nicht mehr feststellen.
+eingabe:
+  zusammenfassung: Das Transportsystem fuhr durch die Schleuse zum Altöllager und riss einen Ablassschlauch
+    ab; rund 40 Liter Öl liefen aus; über welchen Kanal die Fahranweisung kam, ließ sich nicht mehr feststellen.
+erwartet:
+  F:
+    exakt: F02
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/44.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F02

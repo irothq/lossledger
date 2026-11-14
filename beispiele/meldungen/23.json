@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-5672002d9e353da5",
+  "deployer": "D-5705c608687e49a6666d635f20a3d6ad1e99345a6143d1268ca7a05b6e1f7577",
+  "verwaltung": "sha256:aa596182b76c3569c399f7423ede593a60142f4a6477236cbeb542ee01ec160c",
+  "tag": "2026-10-12",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "AB-SERVICE-ANTWORT-01"
+  },
+  "einordnung": {
+    "F": "F05",
+    "U": "U03",
+    "K": "K02",
+    "SA": [
+      "SA05"
+    ],
+    "SB": "SB02",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD02",
+    "AL": "AL02",
+    "C": "C02",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Zwei Agenten beantworteten sich gegenseitig die Bestätigungen; 300 Nachrichten an einen Kunden."
+}

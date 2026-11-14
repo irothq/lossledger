@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-54e39a1462d7fcc1",
+  "deployer": "D-36ec83ef18cb7c71418cff6f14a8bae6250203d077582ca77e4ee659223d42b5",
+  "verwaltung": "sha256:0e24d5a832ebd2bb768a2707fb0365538ad8ff36ece8b60ab45ee243100e1aca",
+  "tag": "2026-09-09",
+  "exposition_monat": "2026-09",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.1",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-FERTIG-CNCPROG-01"
+  },
+  "einordnung": {
+    "F": "F04",
+    "U": "U04",
+    "K": "K07",
+    "SA": [
+      "SA11"
+    ],
+    "SB": "SB01",
+    "SR": "SR01",
+    "AF": "AF01",
+    "AD": "AD01",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU02",
+    "PA": "PA01",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Im Simulationslauf fuhr das Programm in die Spannvorrichtung; vor dem Echtlauf erkannt."
+}

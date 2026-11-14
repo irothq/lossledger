@@ -1,0 +1,24 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0049
+art: aufgabe
+titel: 'Laut Anbieter führte der Agent etwa einen Monat lang einen kleinen echten Laden: Verkauf unter
+  Einstandspreis, Rabatte auf Zuruf, ein erfundenes Zahlungskonto. Der Laden verlor Wert.'
+eingabe:
+  zusammenfassung: 'Laut Anbieter führte der Agent etwa einen Monat lang einen kleinen echten Laden: Verkauf
+    unter Einstandspreis, Rabatte auf Zuruf, ein erfundenes Zahlungskonto. Der Laden verlor Wert.'
+erwartet:
+  F:
+    exakt: F02
+  K:
+    exakt: K01
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/oeffentlich.yaml project-vend-2025 (https://www.anthropic.com/research/project-vend-1)
+  erzeugt_am: '2026-11-12'
+tags:
+- oeffentlich
+- F-F02

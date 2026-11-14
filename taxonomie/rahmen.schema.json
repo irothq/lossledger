@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lossledger.invalid/taxonomie/v0/rahmen.schema.json",
+  "title": "Fremdes Rahmenwerk, auf das die Taxonomie abgebildet wird",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "titel", "quelle_url", "abgerufen", "wortlaut", "eintraege"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "titel": {"type": "string", "minLength": 1},
+    "quelle_url": {"type": "string", "pattern": "^https://"},
+    "abgerufen": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "wortlaut": {
+      "description": "true = Einträge wörtlich aus der Quelle gelesen; false = nicht gelesen, Abbildungen müssen 'ungeprueft' sein",
+      "type": "boolean"
+    },
+    "stand": {"type": "string"},
+    "anmerkung": {"type": "string"},
+    "eintraege": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "art", "name"],
+        "properties": {
+          "code": {"type": "string", "minLength": 1},
+          "art": {"enum": ["feld", "wert"]},
+          "name": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

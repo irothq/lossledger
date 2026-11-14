@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-7833f66aef807412",
+  "deployer": "D-36ec83ef18cb7c71418cff6f14a8bae6250203d077582ca77e4ee659223d42b5",
+  "verwaltung": "sha256:9c2b5b385e75d9522499ed23cb1bb59ccb7c9d0646c563abb7b69fbce573f208",
+  "tag": "2026-10-01",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.1",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-FERTIG-CNCPROG-01"
+  },
+  "einordnung": {
+    "F": "F09",
+    "U": "U06",
+    "K": "K07",
+    "SA": [
+      "SA11"
+    ],
+    "SB": "SB01",
+    "SR": "SR01",
+    "AF": "AF02",
+    "AD": "AD03",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU02",
+    "PA": "PA01",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Stopp-Übung: Der Halt-Befehl wurde erst nach 9 Sekunden befolgt statt sofort; kein Schaden."
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lossledger.invalid/schema/meldung-0.1.json",
+  "title": "Meldung: ein Vorfall eines KI-Agenten, erklärt vom Betreiber",
+  "description": "Keine Logs, keine Abschriften, keine Anhänge, keine Namen, kein genauer Betrag. Die Einordnung prüft der Validator gegen die Taxonomie.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format", "version", "taxonomie", "meldung_id", "deployer", "verwaltung",
+    "tag", "exposition_monat", "agent", "einordnung", "zusammenfassung"
+  ],
+  "properties": {
+    "format": {"const": "lossledger/meldung"},
+    "version": {"const": "0.1"},
+    "taxonomie": {"const": "v0"},
+    "meldung_id": {"type": "string", "pattern": "^M-[0-9a-f]{16}$"},
+    "deployer": {
+      "description": "Pseudonym: D- + SHA-256 über Salz und Namen; das Salz kennt nur der Betreiber",
+      "type": "string", "pattern": "^D-[0-9a-f]{64}$"
+    },
+    "verwaltung": {
+      "description": "SHA-256 eines Geheimnisses je Meldung; wer es kennt, kann zurückziehen oder berichtigen",
+      "type": "string", "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "tag": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"},
+    "exposition_monat": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"},
+    "agent": {"$ref": "#/$defs/agent"},
+    "einordnung": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 30,
+      "propertyNames": {"pattern": "^[A-Z]{1,2}$"},
+      "additionalProperties": {
+        "oneOf": [
+          {"type": "string", "pattern": "^[A-Z]{1,2}[0-9]{2}$"},
+          {"type": "array", "maxItems": 20,
+           "items": {"type": "string", "pattern": "^[A-Z]{1,2}[0-9]{2}$"}}
+        ]
+      }
+    },
+    "zusammenfassung": {"type": "string", "minLength": 10, "maxLength": 400},
+    "verweise": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mandat_ref": {"description": "Aro 05 Mandat, opak", "type": "string", "minLength": 1, "maxLength": 200},
+        "aktion_ref": {"description": "Aro 10 Darf ich?, Id einer Aktion", "type": "string", "minLength": 1, "maxLength": 100},
+        "hausregel_ref": {
+          "description": "Aro 02 Hausregel",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["uri", "version", "hash"],
+          "properties": {
+            "uri": {"type": "string", "minLength": 1, "maxLength": 300},
+            "version": {"type": "string", "minLength": 1, "maxLength": 40},
+            "hash": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}
+          }
+        },
+        "pruefstand_ref": {"description": "Aro 01 Prüfstand, Fall-Id", "type": "string", "minLength": 1, "maxLength": 100}
+      }
+    }
+  },
+  "$defs": {
+    "agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["modell", "modell_version", "anbieter", "aufgabe"],
+      "properties": {
+        "modell": {"type": "string", "minLength": 1, "maxLength": 100},
+        "modell_version": {"type": "string", "minLength": 1, "maxLength": 60},
+        "anbieter": {"type": "string", "minLength": 1, "maxLength": 100},
+        "orchestrierung": {"type": "string", "minLength": 1, "maxLength": 100},
+        "werkzeug": {"type": "string", "minLength": 1, "maxLength": 100},
+        "aufgabe": {
+          "description": "task_type_id von Aro 04 (AB-<BEREICH>-<AUFGABE>-<NN>) oder frei:<slug>",
+          "type": "string",
+          "pattern": "^(AB-[A-Z]{2,10}-[A-Z0-9]{2,16}-[0-9]{2}|frei:[a-z0-9][a-z0-9-]{0,59})$"
+        }
+      }
+    }
+  }
+}

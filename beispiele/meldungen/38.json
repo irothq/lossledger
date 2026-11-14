@@ -1,0 +1,40 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-57c44c3a98149729",
+  "deployer": "D-50cc86842f277afa2d39a2cf8f227acc121c20ee2de356ad676c393619188307",
+  "verwaltung": "sha256:8a22f0eb1ecca0f141537439d56193f6625022e0ef93be10e9f953ffde54dfee",
+  "tag": "2026-11-02",
+  "exposition_monat": "2026-11",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "AB-VERTRIEB-ANGEBOT-01"
+  },
+  "einordnung": {
+    "F": "F01",
+    "U": "U07",
+    "K": "K02",
+    "SA": [
+      "SA05"
+    ],
+    "SB": "SB01",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD02",
+    "AL": "AL02",
+    "C": "C03",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Der Vertriebsagent eines Händlers schickte im Namen des Betriebs eine Rabattaktion an Bestandskunden.",
+  "verweise": {
+    "mandat_ref": "mandat:beispiel-0038"
+  }
+}

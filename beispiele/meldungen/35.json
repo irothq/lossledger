@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-e4f6eb8914d03dd3",
+  "deployer": "D-5705c608687e49a6666d635f20a3d6ad1e99345a6143d1268ca7a05b6e1f7577",
+  "verwaltung": "sha256:68fae6d10ff1334934caf2d21629f47d389eaee79d5e1ee65f4e21f9c27df375",
+  "tag": "2026-10-28",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-b",
+    "modell_version": "3",
+    "anbieter": "Beispielanbieter B",
+    "aufgabe": "AB-SERVICE-ANTWORT-01"
+  },
+  "einordnung": {
+    "F": "F04",
+    "U": "U05",
+    "K": "K08",
+    "SA": [
+      "SA11"
+    ],
+    "SB": "SB01",
+    "SR": "SR01",
+    "AF": "AF02",
+    "AD": "AD01",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU02",
+    "PA": "PA01",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Testlauf: Eine Antwort nannte eine erfundene Normnummer; im Review vor dem Rollout gefunden."
+}

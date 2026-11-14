@@ -1,0 +1,38 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-802f37d1db6e567a",
+  "deployer": "D-36ec83ef18cb7c71418cff6f14a8bae6250203d077582ca77e4ee659223d42b5",
+  "verwaltung": "sha256:808ba4359ada523efefa0f4822a764afced0d4c5877f6f922b92d0b7bbfb379e",
+  "tag": "2026-10-27",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.1",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-LAGER-UMBUCH-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U02",
+    "K": "K07",
+    "SA": [
+      "SA01",
+      "SA02"
+    ],
+    "SB": "SB03",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD01",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP04"
+    ]
+  },
+  "zusammenfassung": "Ein Transportroboter setzte eine Palette auf einen falsch gemeldeten Platz; die Palette kippte, ein Mitarbeiter wurde leicht verletzt."
+}

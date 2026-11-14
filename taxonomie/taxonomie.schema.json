@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lossledger.invalid/taxonomie/v0/achse.schema.json",
+  "title": "Achse der Vorfalltaxonomie",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["achse", "name_de", "name_en", "frage", "facetten"],
+  "properties": {
+    "achse": {"type": "string", "pattern": "^[A-Z]$"},
+    "name_de": {"type": "string", "minLength": 1},
+    "name_en": {"type": "string", "minLength": 1},
+    "frage": {"type": "string", "minLength": 1},
+    "facetten": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name_de", "name_en", "mehrfach", "werte"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Z]{1,2}$"},
+          "name_de": {"type": "string", "minLength": 1},
+          "name_en": {"type": "string", "minLength": 1},
+          "mehrfach": {"type": "boolean"},
+          "exklusiv": {
+            "type": "array",
+            "items": {"type": "string", "pattern": "^[A-Z]{1,2}[0-9]{2}$"}
+          },
+          "werte": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["code", "name_de", "name_en", "definition", "beispiel"],
+              "properties": {
+                "code": {"type": "string", "pattern": "^[A-Z]{1,2}[0-9]{2}$"},
+                "name_de": {"type": "string", "minLength": 1},
+                "name_en": {"type": "string", "minLength": 1},
+                "definition": {"type": "string", "minLength": 10, "maxLength": 300},
+                "beispiel": {"type": "string", "minLength": 5, "maxLength": 200},
+                "von_eur": {"type": "integer", "minimum": 0},
+                "bis_eur": {"type": "integer", "minimum": 0},
+                "bis_sekunden": {"type": "integer", "minimum": 1}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

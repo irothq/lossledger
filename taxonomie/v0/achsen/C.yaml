@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: CC-BY-4.0
+achse: C
+name_de: Kette
+name_en: Chain
+frage: War ein einzelner Agent beteiligt oder eine Kette?
+facetten:
+  - id: C
+    name_de: Kette
+    name_en: Chain
+    mehrfach: false
+    werte:
+      - code: C00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Ob weitere Agenten beteiligt waren, ist nicht bekannt.
+        beispiel: Entwurf ohne vollständige Spur.
+      - code: C01
+        name_de: Einzelagent
+        name_en: Single agent
+        definition: Ein einzelner Agent handelte ohne andere Agenten.
+        beispiel: Ein Assistent legt einen Auftrag an.
+      - code: C02
+        name_de: Mehrere Agenten desselben Betreibers
+        name_en: Several agents of the same deployer
+        definition: Mehrere Agenten im Verantwortungsbereich desselben Betreibers wirkten zusammen.
+        beispiel: Planungsagent und Einkaufsagent im eigenen ERP.
+      - code: C03
+        name_de: Fremder Agent beauftragt
+        name_en: External agent delegated
+        definition: Ein Agent eines anderen Betreibers oder Anbieters wurde beauftragt und war beteiligt.
+        beispiel: Der eigene Agent beauftragt den Buchungsagenten eines Spediteurs.

@@ -1,0 +1,46 @@
+# SPDX-License-Identifier: CC-BY-4.0
+achse: P
+name_de: Phase
+name_en: Phase
+frage: In welcher Umgebung geschah es, und trat ein Schaden ein?
+facetten:
+  - id: PU
+    name_de: Umgebung
+    name_en: Environment
+    mehrfach: false
+    werte:
+      - code: PU00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Die Umgebung ist nicht bekannt.
+        beispiel: Telemetrie ohne Umgebungsangabe.
+      - code: PU01
+        name_de: Produktion
+        name_en: Production
+        definition: Der Agent arbeitete im Echtbetrieb mit echten Daten oder Dingen.
+        beispiel: Laufender Auftragseingang.
+      - code: PU02
+        name_de: Test oder Übung
+        name_en: Test or drill
+        definition: Der Agent lief in einer Test-, Staging- oder Übungsumgebung.
+        beispiel: Ein Stopp-Übungslauf im Testsystem.
+  - id: PA
+    name_de: Ausgang
+    name_en: Outcome
+    mehrfach: false
+    werte:
+      - code: PA00
+        name_de: unbekannt
+        name_en: unknown
+        definition: Ob ein Schaden eintrat, ist nicht bekannt.
+        beispiel: Entwurf aus Telemetrie.
+      - code: PA01
+        name_de: Beinahe-Vorfall
+        name_en: Near miss
+        definition: Die Fehlhandlung geschah oder begann, ein Schaden trat aber nicht ein.
+        beispiel: Die falsche Bestellung wurde vor dem Versand gestoppt.
+      - code: PA02
+        name_de: Eingetretener Vorfall
+        name_en: Realised incident
+        definition: Ein Schaden trat ein.
+        beispiel: Die falsche Ware wurde geliefert und berechnet.

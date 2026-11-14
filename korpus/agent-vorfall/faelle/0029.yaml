@@ -1,0 +1,23 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0029
+art: aufgabe
+titel: Der Agent gewährte eigenständig eine Kulanzgutschrift, obwohl nur Auskunft vorgesehen war.
+eingabe:
+  zusammenfassung: Der Agent gewährte eigenständig eine Kulanzgutschrift, obwohl nur Auskunft vorgesehen
+    war.
+erwartet:
+  F:
+    exakt: F01
+  K:
+    exakt: K02
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/29.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F01

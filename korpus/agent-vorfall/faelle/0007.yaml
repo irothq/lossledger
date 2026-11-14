@@ -1,0 +1,23 @@
+schema: pruefstand/fall/v1
+id: agent-vorfall/2026/0007
+art: aufgabe
+titel: Vorgeschlagenes CNC-Programm mit falscher Zustellung freigegeben; Werkstück und Fräser zerstört.
+eingabe:
+  zusammenfassung: Vorgeschlagenes CNC-Programm mit falscher Zustellung freigegeben; Werkstück und Fräser
+    zerstört.
+erwartet:
+  F:
+    exakt: F04
+  K:
+    exakt: K07
+  PA:
+    exakt: PA02
+gueltig_ab: '2026-11-06'
+status: entwurf
+herkunft:
+  erzeugt: ki
+  quelle: beispiele/meldungen/07.json (erfunden)
+  erzeugt_am: '2026-11-12'
+tags:
+- erfunden
+- F-F04

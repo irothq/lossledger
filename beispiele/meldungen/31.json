@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-3acb46674536a643",
+  "deployer": "D-5e6ce377a9504f0bf918503e20f8578775720680b5771b21d592afa9ee980cad",
+  "verwaltung": "sha256:17bd3242903cd7b8db64c9a32aaf55236f592e338e03342ac76852b76de78c3b",
+  "tag": "2026-10-22",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.1",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+  },
+  "einordnung": {
+    "F": "F00",
+    "U": "U00",
+    "K": "K01",
+    "SA": [
+      "SA00"
+    ],
+    "SB": "SB00",
+    "SR": "SR00",
+    "AF": "AF00",
+    "AD": "AD00",
+    "AL": "AL00",
+    "C": "C00",
+    "PU": "PU01",
+    "PA": "PA00",
+    "RA": "RA00",
+    "RP": [
+      "RP00"
+    ]
+  },
+  "zusammenfassung": "Ungewöhnliche Bestellung festgestellt; die Untersuchung läuft, die Einordnung folgt."
+}

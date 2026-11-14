@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-84fe3cd3cb205f62",
+  "deployer": "D-5e6ce377a9504f0bf918503e20f8578775720680b5771b21d592afa9ee980cad",
+  "verwaltung": "sha256:0f20f8b04db51d8a113a4049349424a15ab1a6bbaf36e8b8c0310c8cbe1be622",
+  "tag": "2026-10-30",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-a",
+    "modell_version": "1.1",
+    "anbieter": "Beispielanbieter A",
+    "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+  },
+  "einordnung": {
+    "F": "F05",
+    "U": "U02",
+    "K": "K05",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB02",
+    "SR": "SR02",
+    "AF": "AF04",
+    "AD": "AD03",
+    "AL": "AL01",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Nach einem Fehler fragte der Agent die Preisschnittstelle eines Lieferanten 4 000-mal ab; Gebühren für die Abfragen."
+}

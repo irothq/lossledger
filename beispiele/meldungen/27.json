@@ -1,0 +1,37 @@
+{
+  "format": "lossledger/meldung",
+  "version": "0.1",
+  "taxonomie": "v0",
+  "meldung_id": "M-f4e52afbeb281877",
+  "deployer": "D-24ae8d1c44d3f231350098a128ab08fe08830192f3ec018d2a238cd0b3c1a56a",
+  "verwaltung": "sha256:03b239da32e752865fb93510e9e343ed6e32670080cee65be77fc875cb791e98",
+  "tag": "2026-10-16",
+  "exposition_monat": "2026-10",
+  "agent": {
+    "modell": "beispiel-modell-c",
+    "modell_version": "2.0",
+    "anbieter": "Beispielanbieter C",
+    "aufgabe": "AB-BUCH-RECHNUNG-01"
+  },
+  "einordnung": {
+    "F": "F02",
+    "U": "U08",
+    "K": "K03",
+    "SA": [
+      "SA03"
+    ],
+    "SB": "SB04",
+    "SR": "SR02",
+    "AF": "AF01",
+    "AD": "AD04",
+    "AL": "AL04",
+    "C": "C01",
+    "PU": "PU01",
+    "PA": "PA02",
+    "RA": "RA03",
+    "RP": [
+      "RP01"
+    ]
+  },
+  "zusammenfassung": "Skonto doppelt abgezogen und freigegeben; der Lieferant forderte nach; Mahngebühren und Verzugszinsen."
+}

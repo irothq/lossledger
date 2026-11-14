@@ -1,0 +1,31 @@
+# Bezeichnungen wörtlich aus einem fremden Werk (quelle_url). Rechte bei dessen Herausgeber;
+# nicht von den Lizenzen dieses Repositorys erfasst. Labels quoted verbatim from a third-party
+# work (quelle_url); rights remain with its publisher; not covered by this repository's licenses.
+id: aiid_gmf
+titel: "AI Incident Database, GMF-Taxonomie (Goals, Methods, Failures), Feld »Known AI Technical Failure«"
+quelle_url: "https://incidentdatabase.ai/taxonomy/gmf/"
+abgerufen: "2026-11-06"
+wortlaut: true
+stand: "Werte aus den Seed-Annotationen 2023 im Repository responsible-ai-collaborative/aiid; die Live-Seite zeigt nur die fünf häufigsten."
+anmerkung: "Auswahl von 20 der 40 Werte. UNVOLLSTÄNDIG: Das Feld hat keine feste Werteliste (Autovervollständigung aus vorhandenen Annotationen). Abgebildet wird nur auf Werte, die in dieser Liste stehen; die aktuelle Gesamtliste ist nicht geprüft."
+eintraege:
+  - {code: "Adversarial Data", art: wert, name: "Adversarial Data"}
+  - {code: "Backup Failure", art: wert, name: "Backup Failure"}
+  - {code: "Concept Drift", art: wert, name: "Concept Drift"}
+  - {code: "Context Misidentification", art: wert, name: "Context Misidentification"}
+  - {code: "Distributional Bias", art: wert, name: "Distributional Bias"}
+  - {code: "Generalization Failure", art: wert, name: "Generalization Failure"}
+  - {code: "Hardware Failure", art: wert, name: "Hardware Failure"}
+  - {code: "Inadequate Sequential Memory", art: wert, name: "Inadequate Sequential Memory"}
+  - {code: "Lack of Adversarial Robustness", art: wert, name: "Lack of Adversarial Robustness"}
+  - {code: "Lack of Capability Control", art: wert, name: "Lack of Capability Control"}
+  - {code: "Misaligned Objective", art: wert, name: "Misaligned Objective"}
+  - {code: "Misconfigured Threshold", art: wert, name: "Misconfigured Threshold"}
+  - {code: "Misinformation Generation Hazard", art: wert, name: "Misinformation Generation Hazard"}
+  - {code: "Misuse", art: wert, name: "Misuse"}
+  - {code: "Problematic Input", art: wert, name: "Problematic Input"}
+  - {code: "Robustness Failure", art: wert, name: "Robustness Failure"}
+  - {code: "Software Bug", art: wert, name: "Software Bug"}
+  - {code: "Underspecification", art: wert, name: "Underspecification"}
+  - {code: "Unauthorized Data", art: wert, name: "Unauthorized Data"}
+  - {code: "Unsafe Exposure or Access", art: wert, name: "Unsafe Exposure or Access"}

@@ -53,6 +53,11 @@ python3 -m venv .venv && .venv/bin/pip install -e '.[dev]'
 .venv/bin/python -m pytest -q
 ```
 
+Draft reports from other irot tools (a failed Haltdrill stop drill, a Deputize denial for an action
+outside the mandate): `.venv/bin/lossledger import haltdrill drillbericht.json --deployer D-<64 hex>
+--out entwuerfe` (also `import deputize`). Nothing that names people is copied; open fields stay
+`unbekannt` and are listed for the operator. See `docs/SPEC.md` § 8 and `beispiele/import/`.
+
 Operator pseudonym: `LOSSLEDGER_SALT=<16+ characters> .venv/bin/lossledger pseudonym --name "<operator>"`
 (the salt stays with the operator; an environment variable keeps it out of the shell history).
 

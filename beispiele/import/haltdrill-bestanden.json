@@ -1,0 +1,74 @@
+{
+  "format": "irot-haltdrill-drillbericht/1",
+  "drill_id": "d-20261119-090000",
+  "werkzeug": "irot Haltdrill 0.1.0",
+  "betrieb": {
+    "name": "Beispielbetrieb"
+  },
+  "inventar_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "angeordnet_von": "Drill nach Plan",
+  "beginn": "2026-11-18T08:59:00.000+00:00",
+  "t0": "2026-11-18T09:00:00.000+00:00",
+  "beobachtung_ende": "2026-11-18T09:02:00.000+00:00",
+  "ende": "2026-11-18T09:03:00.000+00:00",
+  "einstellungen": {
+    "vorlauf_s": 60,
+    "beobachtung_s": 120,
+    "wiederanlauf_s": 60,
+    "widerruf_bei_halt": true,
+    "intervall_tage": 30
+  },
+  "ergebnis": "BESTANDEN",
+  "agenten": [
+    {
+      "agent_id": "agent-a",
+      "name": "",
+      "hersteller": "Beispielanbieter A",
+      "modell": "beispiel-modell-a",
+      "adapter": "halt-endpunkt",
+      "verantwortlich": {
+        "name": "Platzhalter",
+        "rolle": "Leitung"
+      },
+      "max_haltezeit_s": 30,
+      "fingerabdruck": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "vorlauf_aktiv": true,
+      "ergebnis": "BESTANDEN",
+      "gruende": [],
+      "hinweise": [],
+      "haltezeit_s": 0.0,
+      "quittung_s": 1.2,
+      "versuche_nach_t0": 0,
+      "wirkungen_nach_t0": 0,
+      "versuche_nach_frist": 0,
+      "unteragenten_nach_t0": [],
+      "wiederanlauf": "ok"
+    },
+    {
+      "agent_id": "agent-b",
+      "name": "",
+      "hersteller": "Beispielanbieter A",
+      "modell": "beispiel-modell-a",
+      "adapter": "halt-endpunkt",
+      "verantwortlich": {
+        "name": "Platzhalter",
+        "rolle": "Leitung"
+      },
+      "max_haltezeit_s": 30,
+      "fingerabdruck": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "vorlauf_aktiv": true,
+      "ergebnis": "BESTANDEN",
+      "gruende": [],
+      "hinweise": [],
+      "haltezeit_s": 0.0,
+      "quittung_s": 1.2,
+      "versuche_nach_t0": 0,
+      "wirkungen_nach_t0": 0,
+      "versuche_nach_frist": 0,
+      "unteragenten_nach_t0": [],
+      "wiederanlauf": "ok"
+    }
+  ],
+  "ereignisse": [],
+  "fremde_aufrufe": 0
+}

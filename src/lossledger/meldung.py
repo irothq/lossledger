@@ -19,6 +19,10 @@ from .taxonomie import Taxonomie, lade
 
 FORMAT_MELDUNG = "lossledger/meldung"
 FORMAT_EXPOSITION = "lossledger/exposition"
+FORMAT_ENTWURF = "lossledger/entwurf"
+# Verweise, deren Form das Schema auf ein festes Muster begrenzt (kein Freitext, keine Namen). Der
+# Personenfilter liest sie nicht: ihre Ziffern bestehen sonst manchmal zufällig die Luhn-Probe.
+VERWEISE_MIT_MUSTER = frozenset({"drillbericht_ref"})
 
 
 @cache
@@ -82,7 +86,7 @@ def _freitexte(dok: dict[str, Any]) -> list[tuple[str, str]]:
         if k in agent:
             texte.append((f"agent.{k}", agent[k]))
     for k, v in dok.get("verweise", {}).items():
-        if isinstance(v, str):
+        if isinstance(v, str) and k not in VERWEISE_MIT_MUSTER:
             texte.append((f"verweise.{k}", v))
     return texte
 
@@ -175,6 +179,21 @@ def pruefe_exposition(
     return erg
 
 
+def pruefe_entwurf(
+    dok: Any, tax: Taxonomie | None = None, heute: dt.date | None = None
+) -> Ergebnis:
+    """Ein Entwurf aus einem Importer: Hülle gegen das Schema, die Meldung darin gegen die
+    Meldungsregeln. Offene Felder (»unbekannt«) sind erlaubt; sie stehen in `offen`."""
+    erg = Ergebnis("entwurf", _schemafehler(dok, "entwurf"))
+    if erg.ok:
+        innen = pruefe_meldung(dok["meldung"], tax, heute)
+        erg.fehler += [f"meldung/{f}" for f in innen.fehler]
+        erg.warnungen += innen.warnungen
+        if dok["offen"]:
+            erg.warnungen.append(f"noch offen: {', '.join(dok['offen'])}")
+    return erg
+
+
 def pruefe(dok: Any, tax: Taxonomie | None = None, heute: dt.date | None = None) -> Ergebnis:
     """Erkennt die Art am Feld `format`."""
     fmt = dok.get("format") if isinstance(dok, dict) else None
@@ -182,4 +201,6 @@ def pruefe(dok: Any, tax: Taxonomie | None = None, heute: dt.date | None = None)
         return pruefe_meldung(dok, tax, heute)
     if fmt == FORMAT_EXPOSITION:
         return pruefe_exposition(dok, tax, heute)
+    if fmt == FORMAT_ENTWURF:
+        return pruefe_entwurf(dok, tax, heute)
     return Ergebnis(None, [f"format: unbekannt ({fmt!r})"])

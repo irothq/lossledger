@@ -56,7 +56,8 @@
             "hash": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}
           }
         },
-        "pruefstand_ref": {"description": "Aro 01 Prüfstand, Fall-Id", "type": "string", "minLength": 1, "maxLength": 100}
+        "pruefstand_ref": {"description": "Aro 01 Prüfstand, Fall-Id", "type": "string", "minLength": 1, "maxLength": 100},
+        "drillbericht_ref": {"description": "Aro 09 Haltdrill, Id des Drillberichts (nicht des Agenten)", "type": "string", "pattern": "^d-[0-9]{8}-[0-9]{6}$"}
       }
     }
   },

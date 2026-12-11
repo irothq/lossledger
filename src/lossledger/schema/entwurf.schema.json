@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lossledger.invalid/schema/entwurf-0.1.json",
+  "title": "Entwurf einer Meldung mit Eingangsvermerk",
+  "description": "Ein Importer macht aus dem Ergebnis eines anderen Werkzeugs einen Entwurf. Die Meldung darin ist noch nicht eingereicht; offene Felder stehen als »unbekannt« und in `offen`. Der Eingangsvermerk bleibt beim Betreiber und gehört nicht in die eingereichte Meldung.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "version", "quelle", "meldung", "offen", "hinweise"],
+  "properties": {
+    "format": {"const": "lossledger/entwurf"},
+    "version": {"const": "0.1"},
+    "quelle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["system", "format", "ref", "pruefsumme"],
+      "properties": {
+        "system": {"enum": ["haltdrill", "deputize"]},
+        "format": {"type": "string", "minLength": 1, "maxLength": 100},
+        "ref": {"type": ["string", "null"], "maxLength": 200},
+        "agent_ref": {"type": "string", "maxLength": 200},
+        "gruende": {"type": "array", "maxItems": 40, "items": {"type": "string", "maxLength": 60}},
+        "pruefsumme": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}
+      }
+    },
+    "meldung": {"type": "object"},
+    "offen": {"type": "array", "maxItems": 60, "items": {"type": "string", "maxLength": 60}},
+    "hinweise": {"type": "array", "maxItems": 40, "items": {"type": "string", "maxLength": 300}}
+  }
+}

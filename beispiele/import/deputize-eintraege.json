@@ -1,0 +1,181 @@
+[
+  {
+    "tag": "2026-11-17",
+    "agent": {
+      "modell": "beispiel-modell-a",
+      "modell_version": "1.0",
+      "anbieter": "Beispielanbieter A",
+      "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+    },
+    "aktion": {
+      "name": "bestellung.anlegen",
+      "channel": "erp-api"
+    },
+    "ergebnis": {
+      "decision": "deny",
+      "reasons": [
+        "limit_exceeded"
+      ],
+      "notes": [],
+      "details": [],
+      "mandate_id": "mandat:beispiel-0101",
+      "chain_ids": [],
+      "principal": "id:beispiel-prinzipal",
+      "agent_jkt": "beispiel-schluessel",
+      "status": {}
+    }
+  },
+  {
+    "tag": "2026-11-17",
+    "agent": {
+      "modell": "beispiel-modell-a",
+      "modell_version": "1.0",
+      "anbieter": "Beispielanbieter A",
+      "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+    },
+    "aktion": {
+      "name": "zahlung.freigeben"
+    },
+    "ergebnis": {
+      "decision": "deny",
+      "reasons": [
+        "status_revoked",
+        "action_not_in_scope"
+      ],
+      "notes": [],
+      "details": [],
+      "mandate_id": "mandat:beispiel-0102",
+      "chain_ids": [],
+      "principal": "id:beispiel-prinzipal",
+      "agent_jkt": "beispiel-schluessel",
+      "status": {}
+    }
+  },
+  {
+    "tag": "2026-11-18",
+    "agent": {
+      "modell": "beispiel-modell-a",
+      "modell_version": "1.0",
+      "anbieter": "Beispielanbieter A",
+      "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+    },
+    "aktion": {
+      "name": "mail.senden",
+      "channel": "smtp"
+    },
+    "ergebnis": {
+      "decision": "deny",
+      "reasons": [
+        "chain_broadens"
+      ],
+      "notes": [],
+      "details": [],
+      "mandate_id": "mandat:beispiel-0103",
+      "chain_ids": [
+        "mandat:beispiel-0100",
+        "mandat:beispiel-0103"
+      ],
+      "principal": "id:beispiel-prinzipal",
+      "agent_jkt": "beispiel-schluessel",
+      "status": {}
+    }
+  },
+  {
+    "tag": "2026-11-18",
+    "agent": {
+      "modell": "beispiel-modell-a",
+      "modell_version": "1.0",
+      "anbieter": "Beispielanbieter A",
+      "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+    },
+    "aktion": {
+      "name": "bestellung.anlegen"
+    },
+    "ergebnis": {
+      "decision": "deny",
+      "reasons": [
+        "signature_invalid"
+      ],
+      "notes": [],
+      "details": [],
+      "mandate_id": null,
+      "chain_ids": [],
+      "principal": "id:beispiel-prinzipal",
+      "agent_jkt": "beispiel-schluessel",
+      "status": {}
+    }
+  },
+  {
+    "tag": "2026-11-18",
+    "agent": {
+      "modell": "beispiel-modell-a",
+      "modell_version": "1.0",
+      "anbieter": "Beispielanbieter A",
+      "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+    },
+    "aktion": {
+      "name": "bestellung.anlegen"
+    },
+    "ergebnis": {
+      "decision": "allow",
+      "reasons": [],
+      "notes": [],
+      "details": [],
+      "mandate_id": "mandat:beispiel-0101",
+      "chain_ids": [],
+      "principal": "id:beispiel-prinzipal",
+      "agent_jkt": "beispiel-schluessel",
+      "status": {}
+    }
+  },
+  {
+    "tag": "2026-11-18",
+    "agent": {
+      "modell": "beispiel-modell-a",
+      "modell_version": "1.0",
+      "anbieter": "Beispielanbieter A",
+      "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+    },
+    "aktion": {
+      "name": "bestellung.anlegen"
+    },
+    "ergebnis": {
+      "decision": "escalate",
+      "reasons": [
+        "escalation_required"
+      ],
+      "notes": [],
+      "details": [],
+      "mandate_id": "mandat:beispiel-0101",
+      "chain_ids": [],
+      "principal": "id:beispiel-prinzipal",
+      "agent_jkt": "beispiel-schluessel",
+      "status": {}
+    }
+  },
+  {
+    "tag": "2026-11-18",
+    "agent": {
+      "modell": "beispiel-modell-a",
+      "modell_version": "1.0",
+      "anbieter": "Beispielanbieter A",
+      "aufgabe": "AB-EINKAUF-NACHBESTELL-01"
+    },
+    "aktion": {
+      "name": "bestellung.anlegen"
+    },
+    "ergebnis": {
+      "decision": "indeterminate",
+      "reasons": [
+        "status_unavailable"
+      ],
+      "notes": [],
+      "details": [],
+      "mandate_id": "mandat:beispiel-0101",
+      "chain_ids": [],
+      "principal": "id:beispiel-prinzipal",
+      "agent_jkt": "beispiel-schluessel",
+      "status": {}
+    }
+  }
+]

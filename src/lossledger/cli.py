@@ -13,7 +13,7 @@ from typing import Any
 
 import yaml
 
-from . import bericht, meldung, otel, taxonomie
+from . import bericht, importe, meldung, otel, taxonomie
 from .sammler import Abgelehnt, Sammler
 
 
@@ -112,6 +112,49 @@ def _entwurf(a: argparse.Namespace) -> int:
     return 0
 
 
+def _schreibe_importe(erg: importe.Ergebnis, ziel: Path) -> None:
+    """`<id>.entwurf.json` (Meldung mit Eingangsvermerk), `<id>.json` (nur die Meldung, zum
+    Ergänzen und Einreichen) und `<id>.geheimnis` (nur für den Betreiber, Modus 0600)."""
+    ziel.mkdir(parents=True, exist_ok=True)
+    for e in erg.entwuerfe:
+        mid = e.meldung["meldung_id"]
+        (ziel / f"{mid}.entwurf.json").write_text(
+            json.dumps(e.als_entwurf(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        (ziel / f"{mid}.json").write_text(
+            json.dumps(e.meldung, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        geheim = ziel / f"{mid}.geheimnis"
+        geheim.write_text(e.geheimnis + "\n", encoding="utf-8")
+        os.chmod(geheim, 0o600)
+        print(f"{mid}: offen {', '.join(e.offen) or '—'}")
+        for h in e.hinweise:
+            print(f"  Hinweis: {h}")
+    for bezug, grund in erg.uebersprungen:
+        print(f"übersprungen {bezug}: {grund}")
+    if not erg.entwuerfe:
+        print("kein Entwurf erzeugt")
+
+
+def _vorgabe(a: argparse.Namespace) -> dict[str, str]:
+    felder = {"modell": a.modell, "modell_version": a.modell_version, "anbieter": a.anbieter,
+              "aufgabe": a.aufgabe}
+    return {k: v for k, v in felder.items() if v}
+
+
+def _import(a: argparse.Namespace) -> int:
+    if not re.fullmatch(r"D-[0-9a-f]{64}", a.deployer):
+        raise Eingabefehler("--deployer muss D- und 64 Hexziffern sein; erzeugen mit »pseudonym«")
+    dok = _dokumente(Path(a.datei))
+    if a.quelle == "haltdrill":
+        vorgabe = _vorgabe(a)
+        erg = importe.haltdrill_entwuerfe(dok[0], a.deployer,
+                                          agent_vorgabe={"*": vorgabe} if vorgabe else None)
+    else:
+        erg = importe.deputize_entwuerfe(dok if len(dok) != 1 else dok[0], a.deployer,
+                                         agent_vorgabe=_vorgabe(a) or None, tag=a.tag)
+    _schreibe_importe(erg, Path(a.aus))
+    return 0
+
+
 def _bericht(a: argparse.Namespace) -> int:
     m = _dokumente(Path(a.meldung))[0]
     erg = meldung.pruefe_meldung(m)
@@ -192,6 +235,20 @@ def parser() -> argparse.ArgumentParser:
                    help="YAML: tool name → channel code (Werkzeugname → Kanal-Code)")
     x.add_argument("--aus", "--out", dest="aus", default=".")
     x.set_defaults(fn=_entwurf)
+
+    x = u.add_parser("importieren", aliases=["import"],
+                     help="draft reports from a Haltdrill drill report or Deputize decisions "
+                          "(Entwürfe aus Ergebnissen anderer Werkzeuge)")
+    x.add_argument("quelle", choices=["haltdrill", "deputize"])
+    x.add_argument("datei")
+    x.add_argument("--deployer", required=True)
+    x.add_argument("--aus", "--out", dest="aus", default=".")
+    x.add_argument("--tag", help="YYYY-MM-DD, wenn die Quelle kein Datum trägt (Deputize)")
+    x.add_argument("--modell", "--model")
+    x.add_argument("--modell-version", "--model-version", dest="modell_version")
+    x.add_argument("--anbieter", "--provider")
+    x.add_argument("--aufgabe", "--task", help="task_type_id oder frei:<slug>")
+    x.set_defaults(fn=_import)
 
     x = u.add_parser("bericht", aliases=["report"],
                      help="insurer or Art. 73 report from a report file (Bericht)")

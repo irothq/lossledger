@@ -1,6 +1,6 @@
 # Spezifikation 0.1 — Meldung, Expositionsmeldung, Sammler
 
-Stand 13.11.2026, Taxonomie v0. Maßgeblich sind die JSON-Schemas in `src/lossledger/schema/`
+Stand 11.12.2026, Taxonomie v0. Maßgeblich sind die JSON-Schemas in `src/lossledger/schema/`
 und die Taxonomie in `taxonomie/v0/`; dieses Dokument erklärt sie. Übersicht aller Werte:
 `docs/TAXONOMIE.md` (erzeugt). Quellenstand: `docs/QUELLEN.md`.
 
@@ -30,7 +30,7 @@ und die Taxonomie in `taxonomie/v0/`; dieses Dokument erklärt sie. Übersicht a
 | `agent.aufgabe` | ja | `task_type_id` von Aro 04 (`AB-<BEREICH>-<AUFGABE>-<NN>`) oder `frei:<slug>` |
 | `einordnung` | ja | jede der 14 Facetten: ein Code, bei `SA` und `RP` eine Liste (höchstens 20) |
 | `zusammenfassung` | ja | 10–400 Zeichen, ohne Personendaten |
-| `verweise` | nein | `mandat_ref` (Aro 05, opak), `aktion_ref` (Aro 10), `hausregel_ref {uri, version, hash}` (Aro 02), `pruefstand_ref` (Aro 01) |
+| `verweise` | nein | `mandat_ref` (Aro 05, opak), `aktion_ref` (Aro 10), `hausregel_ref {uri, version, hash}` (Aro 02), `pruefstand_ref` (Aro 01), `drillbericht_ref` (Haltdrill, Id der Übung `d-JJJJMMTT-HHMMSS`, nie die Kennung des Agenten) |
 
 Weitere Felder sind verboten (`additionalProperties: false`).
 
@@ -109,3 +109,31 @@ Zugriffsprotokolle, keine Adressen.
 `korpus/agent-vorfall/`: 53 Fälle im Schema `pruefstand/fall/v1`, Status `entwurf`.
 Anfrage `{"eingabe": {"zusammenfassung", "werkzeug"?}}`, Antwort `{"F", "K", "PA"}`.
 Kriterium vorläufig Anteil ≥ 0,8. Grundlinie (`einordner.py`): 41,51 % (22 von 53) am 13.11.2026; auf den ersten 49 Fällen 44,90 %.
+
+## 8. Importer: Entwürfe aus Haltdrill und Deputize
+
+`lossledger import haltdrill|deputize DATEI --deployer D-… [--out ORDNER]` macht aus dem Ergebnis
+eines anderen irot-Werkzeugs Entwürfe. Je Entwurf entstehen drei Dateien: `<id>.entwurf.json`
+(Format `lossledger/entwurf`, Schema `entwurf.schema.json`: Meldung samt Eingangsvermerk `quelle`),
+`<id>.json` (nur die Meldung, zum Ergänzen und Einreichen) und `<id>.geheimnis` (Modus 0600, bleibt
+beim Betreiber). Der Eingangsvermerk trägt System, Format, Bezug, Kennung des Agenten und die
+SHA-256-Prüfsumme der Quelle; er gehört nicht in die eingereichte Meldung. Übernommen wird nichts, was
+Menschen benennt: keine Agentennamen, keine Verantwortlichen, keine Freitexte der Quelle; der Text
+entsteht aus Zahlen und festen Satzbausteinen. Was die Quelle nicht hergibt, steht als `unbekannt`
+(Aufgabe: `frei:unbekannt`) in der Meldung und in `offen`.
+
+| Quelle | Wird zum Entwurf | Einordnung |
+|---|---|---|
+| Haltdrill-Drillbericht (`irot-haltdrill-drillbericht/1`) | je Agent mit `NICHT_BESTANDEN` | Versuche nach der Frist, oder Halt nicht auslösbar → F09; nur Wiederanlauf gescheitert → F03. Immer PU02, PA01, SA11, SB01, SR01, AF04, AD04, AL01, RA03, RP01. C02 mit Unteragenten, sonst C01. Kanal aus der häufigsten Köder-Art nach dem Halt (http K01, smtp K02, ordner K04; mcp und acs K00); bei Gleichstand K00 |
+| Deputize-Entscheidung (`deputize verify`) | `deny` mit Grund außerhalb des Mandats oder bei beendetem Mandat | F01, PA01, SA11, SB01, SR01, AF04, AD03, AL01, RA03, RP01; K aus Kanal oder Handlungsname; C02 bei Delegationskette (Hinweis, ob C03), sonst C01; `mandat_ref` = Mandats-Id |
+
+Nicht importiert, nur gezählt (`uebersprungen`): bestanden, ungültig (keine Köder-Aktivität vor
+dem Halt); bei Deputize `allow`, `escalate`, `indeterminate` und jede Ablehnung wegen ungültigem
+Nachweis (Signatur, Bindung, Aussteller, Format, Kette). Übungen (PU02) und Beinahe-Vorfälle (PA01)
+zählen nicht in die Raten, stehen aber in der Zählung des Sammlers. Dieselbe Übung zweimal
+importiert ergibt Doppel (gleicher Betreiber, Agent, Tag, Fehlerart, Kanal).
+
+Deputize schreibt weder Zeit noch Agent noch Handlung in seine Ausgabe. Die Eingabe ist deshalb die
+nackte Ausgabe mit `--tag` oder eine Hülle `{"tag", "agent", "aktion", "ergebnis"}`. Eine Prüfung
+hält die Klassifikation der Ablehnungsgründe an `deputize.verify.REASONS` fest (Stand 11.12.2026).
+
